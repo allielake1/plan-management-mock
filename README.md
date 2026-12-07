@@ -1,0 +1,20 @@
+# Plan Management mock
+
+An interactive, static prototype of the updated Plan Management view, built with synthetic plan data.
+
+- Three navigation menus, including the nested Benefits menu
+- Custom columns, hidden filters, and a live matching-plan count
+- Sortable columns, grouping by State, Year, or Metal, and infinite scrolling
+- Browser-local saved view settings; the initial year is the current year plus one
+
+This is a design preview. Navigation destinations are previews and all plan records are generated sample data. No production systems, credentials, or real plan records are connected.
+
+## GitHub Pages
+
+Publish the `main` branch from the repository root in **Settings → Pages → Deploy from a branch**. Open the resulting GitHub Pages URL to share the mock.
+
+Each viewer’s column choices, filters, search, sorting, and grouping are remembered in that browser. Preferences do not sync between viewers or devices.
+
+## Local use
+
+Open `index.html` in a modern browser. The page uses the bundled standalone viewer and a version-pinned Lucide icon library from a CDN; no build step is required.
