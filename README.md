@@ -12,6 +12,7 @@ An interactive, static prototype of the Plans view, built with synthetic plan da
 - Click anywhere on a plan row to expand its details; selection checkboxes remain independent
 - Clickable policy counts open a separate page listing every policy within that plan
 - Saved Products filters and nested grouping by State, Metal, Product Name, and Lock Status
+- Products Year filter uses the reference catalog's plan year (currently 2028); applied filter badges show every selected value and support individual removal or clearing all filters
 - Editing and Locked status filter choices across Products, Plans, and Policies
 - Browser-local saved view settings; the initial year is the current year plus one
 
@@ -32,3 +33,7 @@ Open `index.html` in a modern browser. The page uses the bundled standalone view
 Products and Plan Loader values come from [PY28 Strawman - v.11.30.26](https://docs.google.com/spreadsheets/d/1wHrZi9J3QDfmSu_4mrhs4HU-GLhWnP1xuVserQBykb8/edit?gid=0#gid=0). Repeated and CSR variants roll up under their base product. Plans counts on Products represent reference-sheet variants, not a count of production plan records. Blank states remain unspecified and differing field values are labeled Varies. The Plans and Policies pages continue to use generated sample records.
 
 Product lock statuses are illustrative prototype values; the reference workbook does not define them.
+
+## Changes since initial load
+
+Products retains the initial spreadsheet import as its comparison baseline. The top section lists product additions, removals, and field changes with before-and-after values, including changes within individual plan variants. Search, filters, grouping, column visibility, and pill styling do not count as product data changes. The comparison baseline is retained across page updates. Lock Status is the first column; states appear as pills.
