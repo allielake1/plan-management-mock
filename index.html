@@ -5,19 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com https://persistent.oaistatic.com/plugins/visualize/; style-src 'unsafe-inline' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com https://persistent.oaistatic.com/plugins/visualize/charts/; img-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; font-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; media-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; worker-src blob:; connect-src blob: data:; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>Plan Management — Interactive Mock</title>
+<title>Plans — Interactive Mock</title>
 <style>:root{color-scheme:light dark;background:light-dark(rgb(255 255 255), rgb(24 24 24))}html,body{margin:0}body{box-sizing:border-box;padding:1rem;background:inherit}iframe{display:block;width:100%;height:calc(100vh - 2rem);margin:0 auto;border:0}</style>
 
 </head>
 <body>
-<iframe id="codex-visualization" sandbox="allow-scripts allow-downloads" referrerpolicy="no-referrer" title="Plan Management — Interactive Mock" data-srcdoc="&lt;!doctype html&gt;
+<iframe id="codex-visualization" sandbox="allow-scripts allow-downloads allow-top-navigation-by-user-activation" referrerpolicy="no-referrer" title="Plans — Interactive Mock" data-srcdoc="&lt;!doctype html&gt;
 &lt;html lang=&quot;en&quot; data-visualize-standalone&gt;
 &lt;head&gt;
 &lt;meta charset=&quot;utf-8&quot;&gt;
 &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
 &lt;meta name=&quot;referrer&quot; content=&quot;no-referrer&quot;&gt;
 &lt;meta http-equiv=&quot;Content-Security-Policy&quot; content=&quot;default-src &#x27;none&#x27;; script-src &#x27;unsafe-inline&#x27; &#x27;unsafe-eval&#x27; &#x27;wasm-unsafe-eval&#x27; blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com https://persistent.oaistatic.com/plugins/visualize/; style-src &#x27;unsafe-inline&#x27; blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com https://persistent.oaistatic.com/plugins/visualize/charts/; img-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; font-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; media-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; worker-src blob:; connect-src blob: data:; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;&quot;&gt;
-&lt;title&gt;Plan Management — Interactive Mock&lt;/title&gt;
+&lt;title&gt;Plans — Interactive Mock&lt;/title&gt;
 &lt;style&gt;:root {
   color-scheme: light dark;
   background-color: var(
@@ -1993,7 +1993,7 @@ html&gt;body{padding:0}&lt;/style&gt;
   syncTheme();
 })();
 &lt;/script&gt;
-&lt;div id=&quot;oscar-plan-mock&quot; aria-label=&quot;Plan Management interface preview&quot; data-release=&quot;multi-group-rows-v3&quot;&gt;
+&lt;div id=&quot;oscar-plan-mock&quot; aria-label=&quot;Plans interface preview&quot; data-release=&quot;plans-policies-v4&quot;&gt;
   &lt;header class=&quot;pm-nav&quot;&gt;
     &lt;div class=&quot;pm-nav-wrap&quot;&gt;
       &lt;button type=&quot;button&quot; class=&quot;pm-brand pm-nav-button&quot; data-menu=&quot;configuration&quot; aria-expanded=&quot;false&quot; aria-controls=&quot;pm-configuration-menu&quot;&gt;&lt;span class=&quot;pm-oscar&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;span class=&quot;pm-brand-divider&quot;&gt;&lt;/span&gt;&lt;span&gt;Plans &amp;amp; Benefits Configuration&lt;/span&gt;&lt;i data-lucide=&quot;chevron-down&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/button&gt;
@@ -2021,7 +2021,7 @@ html&gt;body{padding:0}&lt;/style&gt;
     &lt;span class=&quot;pm-preview-label&quot;&gt;PREVIEW&lt;/span&gt;
   &lt;/header&gt;
   &lt;main class=&quot;pm-main&quot;&gt;
-    &lt;div class=&quot;pm-page-heading&quot;&gt;&lt;div&gt;&lt;h1&gt;Plan Management&lt;/h1&gt;&lt;div class=&quot;pm-page-context&quot;&gt;&lt;span id=&quot;pm-results&quot; aria-live=&quot;polite&quot;&gt;&lt;/span&gt;&lt;span class=&quot;pm-dot&quot;&gt;·&lt;/span&gt;&lt;span&gt;Sample data&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;span class=&quot;pm-saved&quot; id=&quot;pm-saved&quot; aria-live=&quot;polite&quot;&gt;&lt;i data-lucide=&quot;check&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;View autosaved&lt;/span&gt;&lt;/div&gt;
+    &lt;div class=&quot;pm-page-heading&quot;&gt;&lt;div&gt;&lt;h1&gt;Plans&lt;/h1&gt;&lt;div class=&quot;pm-page-context&quot;&gt;&lt;span id=&quot;pm-results&quot; aria-live=&quot;polite&quot;&gt;&lt;/span&gt;&lt;span class=&quot;pm-dot&quot;&gt;·&lt;/span&gt;&lt;span&gt;Sample data&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;span class=&quot;pm-saved&quot; id=&quot;pm-saved&quot; aria-live=&quot;polite&quot;&gt;&lt;i data-lucide=&quot;check&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;View autosaved&lt;/span&gt;&lt;/div&gt;
     &lt;div class=&quot;pm-toolbar&quot;&gt;
       &lt;form class=&quot;pm-search&quot; id=&quot;pm-search-form&quot; role=&quot;search&quot;&gt;&lt;i data-lucide=&quot;search&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;input type=&quot;search&quot; id=&quot;pm-search&quot; aria-label=&quot;Search by Plan Name, Plan ID, Policy ID or HIOS ID&quot; placeholder=&quot;Search by Plan Name / Plan ID / Policy ID / HIOS ID&quot; autocomplete=&quot;off&quot;&gt;&lt;button class=&quot;pm-search-submit&quot; type=&quot;submit&quot; aria-label=&quot;Search plans&quot;&gt;&lt;i data-lucide=&quot;arrow-right&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/button&gt;&lt;/form&gt;
       &lt;div class=&quot;pm-toolbar-actions&quot;&gt;
@@ -2036,7 +2036,7 @@ html&gt;body{padding:0}&lt;/style&gt;
     &lt;div class=&quot;pm-table-bottom&quot;&gt;&lt;span id=&quot;pm-loaded-status&quot;&gt;&lt;/span&gt;&lt;span&gt;&lt;i data-lucide=&quot;circle-check&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;Preferences saved automatically&lt;/span&gt;&lt;/div&gt;
   &lt;/main&gt;
   &lt;div class=&quot;pm-toast&quot; id=&quot;pm-toast&quot; role=&quot;status&quot; hidden&gt;&lt;/div&gt;
-  &lt;div class=&quot;pm-dialog-backdrop&quot; id=&quot;pm-dialog-backdrop&quot; hidden&gt;&lt;section class=&quot;pm-dialog&quot; role=&quot;dialog&quot; aria-modal=&quot;true&quot; aria-labelledby=&quot;pm-dialog-title&quot;&gt;&lt;button type=&quot;button&quot; class=&quot;pm-icon-button pm-dialog-close&quot; aria-label=&quot;Close preview&quot; id=&quot;pm-dialog-close&quot;&gt;&lt;i data-lucide=&quot;x&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/button&gt;&lt;span class=&quot;pm-eyebrow&quot;&gt;NAVIGATION PREVIEW&lt;/span&gt;&lt;h2 id=&quot;pm-dialog-title&quot;&gt;&lt;/h2&gt;&lt;p&gt;This destination is available from the new navigation. The interactive mock focuses on Plan Management.&lt;/p&gt;&lt;button type=&quot;button&quot; class=&quot;pm-button pm-button-primary&quot; id=&quot;pm-dialog-return&quot;&gt;Back to Plan Management&lt;/button&gt;&lt;/section&gt;&lt;/div&gt;
+  &lt;div class=&quot;pm-dialog-backdrop&quot; id=&quot;pm-dialog-backdrop&quot; hidden&gt;&lt;section class=&quot;pm-dialog&quot; role=&quot;dialog&quot; aria-modal=&quot;true&quot; aria-labelledby=&quot;pm-dialog-title&quot;&gt;&lt;button type=&quot;button&quot; class=&quot;pm-icon-button pm-dialog-close&quot; aria-label=&quot;Close preview&quot; id=&quot;pm-dialog-close&quot;&gt;&lt;i data-lucide=&quot;x&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/button&gt;&lt;span class=&quot;pm-eyebrow&quot;&gt;NAVIGATION PREVIEW&lt;/span&gt;&lt;h2 id=&quot;pm-dialog-title&quot;&gt;&lt;/h2&gt;&lt;p&gt;This destination is available from the new navigation. The interactive mock focuses on Plans.&lt;/p&gt;&lt;button type=&quot;button&quot; class=&quot;pm-button pm-button-primary&quot; id=&quot;pm-dialog-return&quot;&gt;Back to Plans&lt;/button&gt;&lt;/section&gt;&lt;/div&gt;
 &lt;/div&gt;
 &lt;style&gt;
 #oscar-plan-mock{--pm-bg:light-dark(#ffffff,#18191d);--pm-text:light-dark(#19191b,#f2f1f7);--pm-muted:light-dark(#73727e,#aaa8b8);--pm-border:light-dark(#e6e5ec,#34343e);--pm-soft:light-dark(#f7f7fa,#212229);--pm-hover:light-dark(#f8f7ff,#282539);--pm-purple:light-dark(#574bfa,#a89aff);--pm-purple-ink:light-dark(#4f43df,#bcb1ff);--pm-purple-soft:light-dark(#eeecff,#302946);--pm-strong:#574bfa;--pm-white:#ffffff;--pm-nav:#141416;--pm-nav-ink:#f7f7fa;--pm-shadow:light-dark(0 12px 36px #28213a1f,0 12px 36px #00000066);font-family:Inter,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,sans-serif;color:var(--pm-text);background:var(--pm-bg);font-size:13px;line-height:1.45;position:relative;isolation:isolate;min-width:0;overflow:clip;border:1px solid var(--pm-border);border-radius:10px}
@@ -2058,11 +2058,11 @@ html&gt;body{padding:0}&lt;/style&gt;
   const defaultYear = currentYear + 1;
   const reference = new Date(`${currentYear}-12-07T20:36:00Z`).getTime();
   const storageKey = &#x27;oscar-plan-management-preview-v2&#x27;;
-  const baseColumns = [&#x27;name&#x27;,&#x27;metal&#x27;,&#x27;csr&#x27;,&#x27;lock&#x27;,&#x27;updated&#x27;];
+  const baseColumns = [&#x27;name&#x27;,&#x27;policies&#x27;,&#x27;metal&#x27;,&#x27;csr&#x27;,&#x27;lock&#x27;,&#x27;updated&#x27;];
   const fields = [
     {key:&#x27;year&#x27;,label:&#x27;Year&#x27;}, {key:&#x27;market&#x27;,label:&#x27;Market&#x27;}, {key:&#x27;state&#x27;,label:&#x27;State&#x27;}, {key:&#x27;source&#x27;,label:&#x27;Source&#x27;}, {key:&#x27;planType&#x27;,label:&#x27;Plan Type&#x27;}, {key:&#x27;design&#x27;,label:&#x27;Plan Design Type&#x27;}, {key:&#x27;riders&#x27;,label:&#x27;Benefit Riders&#x27;}, {key:&#x27;metal&#x27;,label:&#x27;Metal Tier&#x27;}, {key:&#x27;aian&#x27;,label:&#x27;AIAN Type&#x27;}, {key:&#x27;csrLevel&#x27;,label:&#x27;CSR Level&#x27;}, {key:&#x27;lifestyle&#x27;,label:&#x27;Lifestyle Type&#x27;}, {key:&#x27;lock&#x27;,label:&#x27;Lock Status&#x27;}, {key:&#x27;updated&#x27;,label:&#x27;Last Updated&#x27;}
   ];
-  const columns = {name:&#x27;Plan Name&#x27;,metal:&#x27;Metal&#x27;,csr:&#x27;CSR/AIAN&#x27;,lock:&#x27;Lock Status&#x27;,updated:&#x27;Last updated&#x27;,...Object.fromEntries(fields.filter(f=&gt;![&#x27;metal&#x27;,&#x27;lock&#x27;,&#x27;updated&#x27;].includes(f.key)).map(f=&gt;[f.key,f.label]))};
+  const columns = {name:&#x27;Plan Name&#x27;,policies:&#x27;Policies&#x27;,metal:&#x27;Metal&#x27;,csr:&#x27;CSR/AIAN&#x27;,lock:&#x27;Lock Status&#x27;,updated:&#x27;Last updated&#x27;,...Object.fromEntries(fields.filter(f=&gt;![&#x27;metal&#x27;,&#x27;lock&#x27;,&#x27;updated&#x27;].includes(f.key)).map(f=&gt;[f.key,f.label]))};
   const filterDefs = [
     {key:&#x27;year&#x27;,label:&#x27;Year&#x27;,values:[String(defaultYear+1),String(defaultYear),String(defaultYear-1)],open:true},
     {key:&#x27;market&#x27;,label:&#x27;Market&#x27;,values:[&#x27;Individual&#x27;,&#x27;Small Group&#x27;]},
@@ -2079,11 +2079,12 @@ html&gt;body{padding:0}&lt;/style&gt;
     {key:&#x27;updated&#x27;,label:&#x27;Last Updated&#x27;,values:[&#x27;Last 7 days&#x27;,&#x27;Last 30 days&#x27;,&#x27;Last 90 days&#x27;]}
   ];
   const groupOptions = [&#x27;state&#x27;,&#x27;year&#x27;,&#x27;metal&#x27;,&#x27;name&#x27;];
-  const defaults = () =&gt; ({version:3,filters:{year:[String(defaultYear)]},columns:[...baseColumns],sort:{key:&#x27;updated&#x27;,dir:&#x27;desc&#x27;},groups:[],query:&#x27;&#x27;,density:&#x27;Comfortable&#x27;});
+  const defaults = () =&gt; ({version:4,filters:{year:[String(defaultYear)]},columns:[...baseColumns],sort:{key:&#x27;updated&#x27;,dir:&#x27;desc&#x27;},groups:[],query:&#x27;&#x27;,density:&#x27;Comfortable&#x27;});
   const normalize = saved =&gt; {
     const d=defaults();
-    if (!saved || ![2,3].includes(saved.version)) return d;
+    if (!saved || ![2,3,4].includes(saved.version)) return d;
     if (Array.isArray(saved.columns)) {d.columns=[...new Set([&#x27;name&#x27;,...saved.columns.filter(k=&gt;k in columns)])];}
+    if(saved.version&lt;4&amp;&amp;!d.columns.includes(&#x27;policies&#x27;))d.columns.splice(d.columns.indexOf(&#x27;name&#x27;)+1,0,&#x27;policies&#x27;);
     if (saved.filters &amp;&amp; typeof saved.filters===&#x27;object&#x27;) {d.filters={};filterDefs.forEach(f=&gt;{const valid=Array.isArray(saved.filters[f.key])?saved.filters[f.key].filter(v=&gt;f.values.includes(String(v))).map(String):[];if(valid.length)d.filters[f.key]=valid;});}
     if (saved.sort &amp;&amp; saved.sort.key in columns &amp;&amp; [&#x27;asc&#x27;,&#x27;desc&#x27;].includes(saved.sort.dir)) d.sort={...saved.sort};
     const savedGroups=Array.isArray(saved.groups)?saved.groups:typeof saved.group===&#x27;string&#x27;?[saved.group]:[];
@@ -2112,6 +2113,13 @@ html&gt;body{padding:0}&lt;/style&gt;
     const updated=reference-((Math.floor(i/6)%74)*86400000+(i%6)*3720000+900000);
     data.push({id:`PLN-${year}-${String(i+1).padStart(5,&#x27;0&#x27;)}`,policy:`POL-${year}-${String(41000+i)}`,hios:`${[&#x27;75642&#x27;,&#x27;86951&#x27;,&#x27;55902&#x27;][i%3]}${states[Math.floor(i/8)%10]}${String(1000000+i).padStart(7,&#x27;0&#x27;)}-01`,name,year:String(year),market:i%8===6?&#x27;Small Group&#x27;:&#x27;Individual&#x27;,state:states[Math.floor(i/8)%10],source:i%8===6?&#x27;Cigna + Oscar&#x27;:&#x27;Oscar&#x27;,planType:[&#x27;HMO&#x27;,&#x27;EPO&#x27;,&#x27;HMO&#x27;,&#x27;PPO&#x27;][i%4],design:name.includes(&#x27;Simple&#x27;)?&#x27;Simple&#x27;:name.includes(&#x27;Core&#x27;)?&#x27;Core&#x27;:name.includes(&#x27;Elite&#x27;)?&#x27;Elite&#x27;:name.includes(&#x27;Cost Share&#x27;)?&#x27;Cost Share&#x27;:&#x27;Classic&#x27;,riders:[&#x27;None&#x27;,&#x27;Adult Dental&#x27;,&#x27;Adult Vision&#x27;,&#x27;Dental + Vision&#x27;][Math.floor(i/3)%4],metal,aian:variant.startsWith(&#x27;AIAN&#x27;)?variant:&#x27;None&#x27;,csrLevel:variant.startsWith(&#x27;CSR&#x27;)?variant:&#x27;None&#x27;,csr:variant===&#x27;None&#x27;?&#x27;—&#x27;:variant,lifestyle:[&#x27;None&#x27;,&#x27;None&#x27;,&#x27;CHOICE&#x27;,&#x27;None&#x27;,&#x27;Buena Salud&#x27;][Math.floor(i/4)%5],lock:i%5===1||i%5===4?&#x27;Unlocked&#x27;:&#x27;Locked&#x27;,updated});
   }
+  data.forEach((plan,index)=&gt;{plan.policies=3+((index*7+5)%10);});
+  function policiesForPlan(plan){return Array.from({length:plan.policies},(_,index)=&gt;({
+    id:index===0?plan.policy:`${plan.policy}-${String(index+1).padStart(2,&#x27;0&#x27;)}`,
+    planId:plan.id,hios:plan.hios.replace(/-\d+$/,`-${String(index+1).padStart(2,&#x27;0&#x27;)}`),
+    year:plan.year,market:plan.market,state:plan.state,source:plan.source,planType:plan.planType,
+    lock:index%4===1?&#x27;Unlocked&#x27;:plan.lock,updated:plan.updated-index*1800000
+  }));}
   const dateFormatter=new Intl.DateTimeFormat(&#x27;en-US&#x27;,{month:&#x27;short&#x27;,day:&#x27;2-digit&#x27;,year:&#x27;numeric&#x27;,timeZone:&#x27;America/New_York&#x27;});
   const timeFormatter=new Intl.DateTimeFormat(&#x27;en-US&#x27;,{hour:&#x27;numeric&#x27;,minute:&#x27;2-digit&#x27;,timeZone:&#x27;America/New_York&#x27;});
   function persist(){
@@ -2122,7 +2130,7 @@ html&gt;body{padding:0}&lt;/style&gt;
   function filterData(){
     const q=state.query.trim().toLowerCase();
     return data.filter(p=&gt;{
-      if(q &amp;&amp; ![p.name,p.id,p.policy,p.hios].some(v=&gt;v.toLowerCase().includes(q)))return false;
+      if(q &amp;&amp; ![p.name,p.id,p.policy,p.hios].some(v=&gt;v.toLowerCase().includes(q))&amp;&amp;!policiesForPlan(p).some(policy=&gt;[policy.id,policy.hios].some(v=&gt;v.toLowerCase().includes(q))))return false;
       return Object.entries(state.filters).every(([key,values])=&gt;{
         if(!values.length)return true;
         if(key===&#x27;updated&#x27;)return values.some(v=&gt;reference-p.updated&lt;=({&#x27;Last 7 days&#x27;:7,&#x27;Last 30 days&#x27;:30,&#x27;Last 90 days&#x27;:90}[v])*86400000);
@@ -2138,7 +2146,7 @@ html&gt;body{padding:0}&lt;/style&gt;
   function positionMenu(){const trigger=$$(&#x27;[data-menu]&#x27;).find(b=&gt;b.dataset.menu===openMenu);if(!trigger)return;const menu=$(&#x27;#&#x27;+trigger.getAttribute(&#x27;aria-controls&#x27;));menu.style.transform=&#x27;&#x27;;const bounds=root.getBoundingClientRect(),rect=menu.getBoundingClientRect();const shift=rect.left&lt;bounds.left+8?bounds.left+8-rect.left:rect.right&gt;bounds.right-8?bounds.right-8-rect.right:0;if(shift)menu.style.transform=`translateX(${shift}px)`;if(openMenu===&#x27;filters&#x27;||openMenu===&#x27;fields&#x27;){menu.style.maxHeight=`${Math.max(280,bounds.bottom-rect.top-12)}px`;menu.style.overflowY=&#x27;auto&#x27;;}}
   function closeMenu(){openMenu=&#x27;&#x27;;$$(&#x27;[data-menu]&#x27;).forEach(b=&gt;{b.setAttribute(&#x27;aria-expanded&#x27;,&#x27;false&#x27;);$(&#x27;#&#x27;+b.getAttribute(&#x27;aria-controls&#x27;)).hidden=true;});}
   function renderFields(){
-    $(&#x27;#pm-fields-menu&#x27;).innerHTML=`&lt;div class=&quot;pm-menu-heading&quot;&gt;&lt;div&gt;&lt;h2&gt;Customize your columns&lt;/h2&gt;&lt;p&gt;Choose the fields you want to see.&lt;/p&gt;&lt;/div&gt;&lt;button type=&quot;button&quot; class=&quot;pm-text-button&quot; data-reset-columns&gt;Reset&lt;/button&gt;&lt;/div&gt;&lt;div class=&quot;pm-fields-grid&quot;&gt;&lt;label class=&quot;pm-field-label&quot;&gt;&lt;input type=&quot;checkbox&quot; checked disabled&gt;&lt;span&gt;Plan Name&lt;/span&gt;&lt;/label&gt;&lt;label class=&quot;pm-field-label&quot;&gt;&lt;input type=&quot;checkbox&quot; data-column=&quot;csr&quot; ${state.columns.includes(&#x27;csr&#x27;)?&#x27;checked&#x27;:&#x27;&#x27;}&gt;&lt;span&gt;CSR/AIAN&lt;/span&gt;&lt;/label&gt;${fields.map(f=&gt;`&lt;label class=&quot;pm-field-label&quot;&gt;&lt;input type=&quot;checkbox&quot; data-column=&quot;${f.key}&quot; ${state.columns.includes(f.key)?&#x27;checked&#x27;:&#x27;&#x27;}&gt;&lt;span&gt;${esc(f.label)}&lt;/span&gt;&lt;/label&gt;`).join(&#x27;&#x27;)}&lt;/div&gt;&lt;div class=&quot;pm-fields-foot&quot;&gt;${state.columns.length} columns visible · Changes save automatically&lt;/div&gt;`;
+    $(&#x27;#pm-fields-menu&#x27;).innerHTML=`&lt;div class=&quot;pm-menu-heading&quot;&gt;&lt;div&gt;&lt;h2&gt;Customize your columns&lt;/h2&gt;&lt;p&gt;Choose the fields you want to see.&lt;/p&gt;&lt;/div&gt;&lt;button type=&quot;button&quot; class=&quot;pm-text-button&quot; data-reset-columns&gt;Reset&lt;/button&gt;&lt;/div&gt;&lt;div class=&quot;pm-fields-grid&quot;&gt;&lt;label class=&quot;pm-field-label&quot;&gt;&lt;input type=&quot;checkbox&quot; checked disabled&gt;&lt;span&gt;Plan Name&lt;/span&gt;&lt;/label&gt;&lt;label class=&quot;pm-field-label&quot;&gt;&lt;input type=&quot;checkbox&quot; data-column=&quot;policies&quot; ${state.columns.includes(&#x27;policies&#x27;)?&#x27;checked&#x27;:&#x27;&#x27;}&gt;&lt;span&gt;Policies&lt;/span&gt;&lt;/label&gt;&lt;label class=&quot;pm-field-label&quot;&gt;&lt;input type=&quot;checkbox&quot; data-column=&quot;csr&quot; ${state.columns.includes(&#x27;csr&#x27;)?&#x27;checked&#x27;:&#x27;&#x27;}&gt;&lt;span&gt;CSR/AIAN&lt;/span&gt;&lt;/label&gt;${fields.map(f=&gt;`&lt;label class=&quot;pm-field-label&quot;&gt;&lt;input type=&quot;checkbox&quot; data-column=&quot;${f.key}&quot; ${state.columns.includes(f.key)?&#x27;checked&#x27;:&#x27;&#x27;}&gt;&lt;span&gt;${esc(f.label)}&lt;/span&gt;&lt;/label&gt;`).join(&#x27;&#x27;)}&lt;/div&gt;&lt;div class=&quot;pm-fields-foot&quot;&gt;${state.columns.length} columns visible · Changes save automatically&lt;/div&gt;`;
   }
   function renderFilters(){
     const opened=new Set($$(&#x27;#pm-filters-menu details[open]&#x27;).map(d=&gt;d.dataset.filter));
@@ -2149,13 +2157,14 @@ html&gt;body{padding:0}&lt;/style&gt;
   }
   function cell(p,key){
     if(key===&#x27;name&#x27;)return `&lt;td class=&quot;pm-name-col&quot;&gt;&lt;button type=&quot;button&quot; class=&quot;pm-plan-name&quot; data-expand=&quot;${p.id}&quot; aria-expanded=&quot;${expanded.has(p.id)}&quot; aria-controls=&quot;pm-detail-${p.id}&quot;&gt;${esc(p.name)}&lt;/button&gt;&lt;span class=&quot;pm-plan-id&quot;&gt;${p.id}&lt;/span&gt;&lt;/td&gt;`;
+    if(key===&#x27;policies&#x27;)return `&lt;td class=&quot;pm-policies-cell&quot;&gt;&lt;a class=&quot;pm-policy-count&quot; href=&quot;./policies.html?plan=${encodeURIComponent(p.id)}&quot; target=&quot;_top&quot; aria-label=&quot;View all ${p.policies} policies for ${esc(p.name)}, ${p.id}&quot;&gt;${p.policies.toLocaleString()}${icon(&#x27;arrow-up-right&#x27;)}&lt;/a&gt;&lt;/td&gt;`;
     if(key===&#x27;metal&#x27;)return `&lt;td&gt;&lt;span class=&quot;pm-metal pm-metal-${p.metal.toLowerCase()}&quot;&gt;&lt;span class=&quot;pm-metal-dot&quot;&gt;&lt;/span&gt;${p.metal}&lt;/span&gt;&lt;/td&gt;`;
     if(key===&#x27;csr&#x27;)return `&lt;td class=&quot;pm-csr-cell&quot;&gt;${p.csr}&lt;/td&gt;`;
     if(key===&#x27;lock&#x27;)return `&lt;td&gt;&lt;span class=&quot;pm-lock ${p.lock===&#x27;Locked&#x27;?&#x27;pm-is-locked&#x27;:&#x27;&#x27;}&quot;&gt;${icon(p.lock===&#x27;Locked&#x27;?&#x27;lock-keyhole&#x27;:&#x27;lock-keyhole-open&#x27;)}${p.lock}&lt;/span&gt;&lt;/td&gt;`;
     if(key===&#x27;updated&#x27;)return `&lt;td class=&quot;pm-updated&quot;&gt;${dateFormatter.format(p.updated)}&lt;small&gt;${timeFormatter.format(p.updated)}&lt;/small&gt;&lt;/td&gt;`;
     return `&lt;td&gt;${esc(p[key])}&lt;/td&gt;`;
   }
-  function detail(p){const details=[[&#x27;Plan ID&#x27;,p.id],[&#x27;Policy ID&#x27;,p.policy],[&#x27;HIOS ID&#x27;,p.hios],[&#x27;Year&#x27;,p.year],[&#x27;Market&#x27;,p.market],[&#x27;State&#x27;,p.state],[&#x27;Source&#x27;,p.source],[&#x27;Plan Type&#x27;,p.planType],[&#x27;Plan Design Type&#x27;,p.design],[&#x27;Benefit Riders&#x27;,p.riders],[&#x27;AIAN Type&#x27;,p.aian],[&#x27;CSR Level&#x27;,p.csrLevel],[&#x27;Lifestyle Type&#x27;,p.lifestyle]];return `&lt;tr class=&quot;pm-row-detail&quot; id=&quot;pm-detail-${p.id}&quot;&gt;&lt;td colspan=&quot;${state.columns.length+2}&quot;&gt;&lt;div class=&quot;pm-detail-grid&quot;&gt;${details.map(([k,v])=&gt;`&lt;div class=&quot;pm-detail-field&quot;&gt;&lt;span&gt;${k}&lt;/span&gt;&lt;span&gt;${esc(v)}&lt;/span&gt;&lt;/div&gt;`).join(&#x27;&#x27;)}&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;`;}
+  function detail(p){const details=[[&#x27;Plan ID&#x27;,p.id],[&#x27;Policies&#x27;,p.policies.toLocaleString()],[&#x27;HIOS ID&#x27;,p.hios],[&#x27;Year&#x27;,p.year],[&#x27;Market&#x27;,p.market],[&#x27;State&#x27;,p.state],[&#x27;Source&#x27;,p.source],[&#x27;Plan Type&#x27;,p.planType],[&#x27;Plan Design Type&#x27;,p.design],[&#x27;Benefit Riders&#x27;,p.riders],[&#x27;AIAN Type&#x27;,p.aian],[&#x27;CSR Level&#x27;,p.csrLevel],[&#x27;Lifestyle Type&#x27;,p.lifestyle]];return `&lt;tr class=&quot;pm-row-detail&quot; id=&quot;pm-detail-${p.id}&quot;&gt;&lt;td colspan=&quot;${state.columns.length+2}&quot;&gt;&lt;div class=&quot;pm-detail-grid&quot;&gt;${details.map(([k,v])=&gt;`&lt;div class=&quot;pm-detail-field&quot;&gt;&lt;span&gt;${k}&lt;/span&gt;&lt;span&gt;${esc(v)}&lt;/span&gt;&lt;/div&gt;`).join(&#x27;&#x27;)}&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;`;}
   function rebuildEntries(){
     flatEntries=[];
     function visit(plans,depth,path){
@@ -2228,7 +2237,7 @@ html&gt;body{padding:0}&lt;/style&gt;
     if(b.hasAttribute(&#x27;data-reset-view&#x27;)){state=defaults();selected.clear();collapsed.clear();visibleLimit=30;render(true);persist();return;}
     if(b.id===&#x27;pm-clear-selection&#x27;){selected.clear();renderRows();return;}
     if(b.id===&#x27;pm-lock-selected&#x27;||b.id===&#x27;pm-unlock-selected&#x27;){const next=b.id===&#x27;pm-lock-selected&#x27;?&#x27;Locked&#x27;:&#x27;Unlocked&#x27;;let count=0;filtered.forEach(p=&gt;{if(selected.has(p.id)){p.lock=next;count++;}});closeMenu();selected.clear();render();toast(`${count.toLocaleString()} sample plans ${next.toLowerCase()}`);return;}
-    if(b.id===&#x27;pm-export&#x27;){const keys=state.columns;const csvLine=arr=&gt;arr.map(v=&gt;&#x27;&quot;&#x27;+String(v).replace(/&quot;/g,&#x27;&quot;&quot;&#x27;)+&#x27;&quot;&#x27;).join(&#x27;,&#x27;);const csv=[csvLine(keys.map(k=&gt;columns[k])),...filtered.map(p=&gt;csvLine(keys.map(k=&gt;k===&#x27;updated&#x27;?new Date(p.updated).toISOString():p[k])))].join(&#x27;\r\n&#x27;);const url=URL.createObjectURL(new Blob([csv],{type:&#x27;text/csv;charset=utf-8;&#x27;}));const a=document.createElement(&#x27;a&#x27;);a.href=url;a.download=&#x27;plan-management-sample-view.csv&#x27;;a.click();setTimeout(()=&gt;URL.revokeObjectURL(url),1000);closeMenu();toast(`Exported ${filtered.length.toLocaleString()} sample plans`);}
+    if(b.id===&#x27;pm-export&#x27;){const keys=state.columns;const csvLine=arr=&gt;arr.map(v=&gt;&#x27;&quot;&#x27;+String(v).replace(/&quot;/g,&#x27;&quot;&quot;&#x27;)+&#x27;&quot;&#x27;).join(&#x27;,&#x27;);const csv=[csvLine(keys.map(k=&gt;columns[k])),...filtered.map(p=&gt;csvLine(keys.map(k=&gt;k===&#x27;updated&#x27;?new Date(p.updated).toISOString():p[k])))].join(&#x27;\r\n&#x27;);const url=URL.createObjectURL(new Blob([csv],{type:&#x27;text/csv;charset=utf-8;&#x27;}));const a=document.createElement(&#x27;a&#x27;);a.href=url;a.download=&#x27;plans-sample-view.csv&#x27;;a.click();setTimeout(()=&gt;URL.revokeObjectURL(url),1000);closeMenu();toast(`Exported ${filtered.length.toLocaleString()} sample plans`);}
   });
   root.addEventListener(&#x27;change&#x27;,event=&gt;{
     const input=event.target;
@@ -2271,6 +2280,14 @@ html&gt;body{padding:0}&lt;/style&gt;
 #oscar-plan-mock .pm-group-controls [data-menu=group]{white-space:normal;text-align:left;justify-content:flex-start;max-width:100%}
 #oscar-plan-mock .pm-table-bottom&gt;span{min-width:0}
 @media(pointer:coarse){#oscar-plan-mock .pm-group-option{min-height:44px}}
+&lt;/style&gt;
+
+&lt;style&gt;
+#oscar-plan-mock .pm-policies-cell{font-variant-numeric:tabular-nums;min-width:86px}
+#oscar-plan-mock .pm-policy-count{display:inline-flex;align-items:center;gap:5px;padding:4px 0;min-width:38px;color:var(--pm-purple-ink);font-size:12px;font-weight:600;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:3px;cursor:var(--cursor-interaction,pointer)}
+#oscar-plan-mock .pm-policy-count:hover{text-decoration-color:currentColor}
+#oscar-plan-mock .pm-policy-count svg{width:12px;height:12px;opacity:.65}
+@media(pointer:coarse){#oscar-plan-mock .pm-policy-count{min-height:44px;min-width:44px}}
 &lt;/style&gt;
 
 &lt;script&gt;
