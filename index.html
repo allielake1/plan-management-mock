@@ -1993,7 +1993,7 @@ html&gt;body{padding:0}&lt;/style&gt;
   syncTheme();
 })();
 &lt;/script&gt;
-&lt;div id=&quot;oscar-plan-mock&quot; aria-label=&quot;Plan Management interface preview&quot;&gt;
+&lt;div id=&quot;oscar-plan-mock&quot; aria-label=&quot;Plan Management interface preview&quot; data-release=&quot;multi-group-rows-v3&quot;&gt;
   &lt;header class=&quot;pm-nav&quot;&gt;
     &lt;div class=&quot;pm-nav-wrap&quot;&gt;
       &lt;button type=&quot;button&quot; class=&quot;pm-brand pm-nav-button&quot; data-menu=&quot;configuration&quot; aria-expanded=&quot;false&quot; aria-controls=&quot;pm-configuration-menu&quot;&gt;&lt;span class=&quot;pm-oscar&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;span class=&quot;pm-brand-divider&quot;&gt;&lt;/span&gt;&lt;span&gt;Plans &amp;amp; Benefits Configuration&lt;/span&gt;&lt;i data-lucide=&quot;chevron-down&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/button&gt;
@@ -2030,7 +2030,7 @@ html&gt;body{padding:0}&lt;/style&gt;
         &lt;div class=&quot;pm-control-wrap&quot;&gt;&lt;button class=&quot;pm-button pm-button-primary&quot; type=&quot;button&quot; data-menu=&quot;actions&quot; aria-expanded=&quot;false&quot; aria-controls=&quot;pm-actions-menu&quot;&gt;Actions&lt;i data-lucide=&quot;chevron-down&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/button&gt;&lt;div class=&quot;pm-menu pm-actions-menu&quot; id=&quot;pm-actions-menu&quot; hidden&gt;&lt;span class=&quot;pm-menu-label&quot;&gt;PLAN ACTIONS&lt;/span&gt;&lt;button type=&quot;button&quot; class=&quot;pm-menu-item&quot; id=&quot;pm-export&quot;&gt;&lt;i data-lucide=&quot;download&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;Export current view&lt;/button&gt;&lt;div class=&quot;pm-menu-rule&quot;&gt;&lt;/div&gt;&lt;button type=&quot;button&quot; class=&quot;pm-menu-item&quot; id=&quot;pm-lock-selected&quot;&gt;&lt;i data-lucide=&quot;lock-keyhole&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;Lock selected plans&lt;/button&gt;&lt;button type=&quot;button&quot; class=&quot;pm-menu-item&quot; id=&quot;pm-unlock-selected&quot;&gt;&lt;i data-lucide=&quot;lock-keyhole-open&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;Unlock selected plans&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;
       &lt;/div&gt;
     &lt;/div&gt;
-    &lt;div class=&quot;pm-view-row&quot;&gt;&lt;div class=&quot;pm-group-controls&quot;&gt;&lt;div class=&quot;pm-control-wrap&quot;&gt;&lt;button class=&quot;pm-button pm-button-quiet&quot; type=&quot;button&quot; data-menu=&quot;group&quot; aria-expanded=&quot;false&quot; aria-controls=&quot;pm-group-menu&quot;&gt;&lt;i data-lucide=&quot;layers&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;span id=&quot;pm-group-label&quot;&gt;Group by&lt;/span&gt;&lt;i data-lucide=&quot;chevron-down&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/button&gt;&lt;div class=&quot;pm-menu pm-group-menu&quot; id=&quot;pm-group-menu&quot; hidden&gt;&lt;span class=&quot;pm-menu-label&quot;&gt;GROUP PLANS BY&lt;/span&gt;&lt;button type=&quot;button&quot; class=&quot;pm-menu-item&quot; data-group=&quot;&quot;&gt;No grouping&lt;/button&gt;&lt;button type=&quot;button&quot; class=&quot;pm-menu-item&quot; data-group=&quot;state&quot;&gt;State&lt;/button&gt;&lt;button type=&quot;button&quot; class=&quot;pm-menu-item&quot; data-group=&quot;year&quot;&gt;Year&lt;/button&gt;&lt;button type=&quot;button&quot; class=&quot;pm-menu-item&quot; data-group=&quot;metal&quot;&gt;Metal&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;&lt;button type=&quot;button&quot; class=&quot;pm-button pm-button-quiet&quot; id=&quot;pm-collapse&quot; disabled&gt;&lt;i data-lucide=&quot;fold-vertical&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;span&gt;Collapse all&lt;/span&gt;&lt;/button&gt;&lt;/div&gt;&lt;div class=&quot;pm-active-filters&quot; id=&quot;pm-active-filters&quot; aria-label=&quot;Active filters&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;pm-view-row&quot;&gt;&lt;div class=&quot;pm-group-controls&quot;&gt;&lt;div class=&quot;pm-control-wrap&quot;&gt;&lt;button class=&quot;pm-button pm-button-quiet&quot; type=&quot;button&quot; data-menu=&quot;group&quot; aria-expanded=&quot;false&quot; aria-controls=&quot;pm-group-menu&quot;&gt;&lt;i data-lucide=&quot;layers&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;span id=&quot;pm-group-label&quot;&gt;Group by&lt;/span&gt;&lt;i data-lucide=&quot;chevron-down&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/button&gt;&lt;div class=&quot;pm-menu pm-group-menu&quot; id=&quot;pm-group-menu&quot; aria-label=&quot;Group plans&quot; hidden&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;pm-active-filters&quot; id=&quot;pm-active-filters&quot; aria-label=&quot;Active filters&quot;&gt;&lt;/div&gt;&lt;/div&gt;
     &lt;div class=&quot;pm-selection&quot; id=&quot;pm-selection&quot; hidden&gt;&lt;span id=&quot;pm-selection-count&quot;&gt;&lt;/span&gt;&lt;button class=&quot;pm-text-button&quot; id=&quot;pm-clear-selection&quot; type=&quot;button&quot;&gt;Clear selection&lt;/button&gt;&lt;span&gt;Use Actions to update selected plans&lt;/span&gt;&lt;/div&gt;
     &lt;div class=&quot;pm-table-frame&quot; id=&quot;pm-table-frame&quot; aria-label=&quot;Plans, scroll to load more&quot;&gt;&lt;table class=&quot;pm-table&quot; id=&quot;pm-table&quot;&gt;&lt;thead id=&quot;pm-thead&quot;&gt;&lt;/thead&gt;&lt;tbody id=&quot;pm-tbody&quot;&gt;&lt;/tbody&gt;&lt;tfoot&gt;&lt;tr&gt;&lt;td id=&quot;pm-sentinel&quot; colspan=&quot;7&quot;&gt;&lt;span class=&quot;pm-scroll-message&quot; id=&quot;pm-scroll-message&quot;&gt;&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tfoot&gt;&lt;/table&gt;&lt;/div&gt;
     &lt;div class=&quot;pm-table-bottom&quot;&gt;&lt;span id=&quot;pm-loaded-status&quot;&gt;&lt;/span&gt;&lt;span&gt;&lt;i data-lucide=&quot;circle-check&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;Preferences saved automatically&lt;/span&gt;&lt;/div&gt;
@@ -2078,14 +2078,16 @@ html&gt;body{padding:0}&lt;/style&gt;
     {key:&#x27;lock&#x27;,label:&#x27;Lock Status&#x27;,values:[&#x27;Locked&#x27;,&#x27;Unlocked&#x27;]},
     {key:&#x27;updated&#x27;,label:&#x27;Last Updated&#x27;,values:[&#x27;Last 7 days&#x27;,&#x27;Last 30 days&#x27;,&#x27;Last 90 days&#x27;]}
   ];
-  const defaults = () =&gt; ({version:2,filters:{year:[String(defaultYear)]},columns:[...baseColumns],sort:{key:&#x27;updated&#x27;,dir:&#x27;desc&#x27;},group:&#x27;&#x27;,query:&#x27;&#x27;,density:&#x27;Comfortable&#x27;});
+  const groupOptions = [&#x27;state&#x27;,&#x27;year&#x27;,&#x27;metal&#x27;,&#x27;name&#x27;];
+  const defaults = () =&gt; ({version:3,filters:{year:[String(defaultYear)]},columns:[...baseColumns],sort:{key:&#x27;updated&#x27;,dir:&#x27;desc&#x27;},groups:[],query:&#x27;&#x27;,density:&#x27;Comfortable&#x27;});
   const normalize = saved =&gt; {
     const d=defaults();
-    if (!saved || saved.version!==2) return d;
+    if (!saved || ![2,3].includes(saved.version)) return d;
     if (Array.isArray(saved.columns)) {d.columns=[...new Set([&#x27;name&#x27;,...saved.columns.filter(k=&gt;k in columns)])];}
     if (saved.filters &amp;&amp; typeof saved.filters===&#x27;object&#x27;) {d.filters={};filterDefs.forEach(f=&gt;{const valid=Array.isArray(saved.filters[f.key])?saved.filters[f.key].filter(v=&gt;f.values.includes(String(v))).map(String):[];if(valid.length)d.filters[f.key]=valid;});}
     if (saved.sort &amp;&amp; saved.sort.key in columns &amp;&amp; [&#x27;asc&#x27;,&#x27;desc&#x27;].includes(saved.sort.dir)) d.sort={...saved.sort};
-    if ([&#x27;&#x27;,&#x27;state&#x27;,&#x27;year&#x27;,&#x27;metal&#x27;].includes(saved.group)) d.group=saved.group;
+    const savedGroups=Array.isArray(saved.groups)?saved.groups:typeof saved.group===&#x27;string&#x27;?[saved.group]:[];
+    d.groups=[...new Set(savedGroups.filter(key=&gt;groupOptions.includes(key)))];
     if (typeof saved.query===&#x27;string&#x27;) d.query=saved.query.slice(0,200);
     if ([&#x27;Comfortable&#x27;,&#x27;Compact&#x27;].includes(saved.density)) d.density=saved.density;
     return d;
@@ -2142,34 +2144,44 @@ html&gt;body{padding:0}&lt;/style&gt;
     const opened=new Set($$(&#x27;#pm-filters-menu details[open]&#x27;).map(d=&gt;d.dataset.filter));
     $(&#x27;#pm-filters-menu&#x27;).innerHTML=`&lt;div class=&quot;pm-menu-heading&quot;&gt;&lt;div&gt;&lt;h2&gt;Filter plans&lt;/h2&gt;&lt;p&gt;Your filters are saved with this view.&lt;/p&gt;&lt;/div&gt;&lt;button type=&quot;button&quot; class=&quot;pm-text-button&quot; data-clear-filters&gt;Clear all&lt;/button&gt;&lt;/div&gt;&lt;div class=&quot;pm-filter-grid&quot;&gt;${filterDefs.map(f=&gt;`&lt;details class=&quot;pm-filter-section&quot; data-filter=&quot;${f.key}&quot; ${opened.has(f.key)||(!opened.size&amp;&amp;f.open)?&#x27;open&#x27;:&#x27;&#x27;}&gt;&lt;summary&gt;${esc(f.label)}${state.filters[f.key]?.length?`&lt;span class=&quot;pm-count&quot;&gt;${state.filters[f.key].length}&lt;/span&gt;`:&#x27;&#x27;}${icon(&#x27;chevron-down&#x27;)}&lt;/summary&gt;&lt;div class=&quot;pm-filter-options&quot;&gt;${f.values.map(v=&gt;`&lt;label class=&quot;pm-filter-option ${v.length&gt;13?&#x27;pm-wide-option&#x27;:&#x27;&#x27;}&quot;&gt;&lt;input type=&quot;checkbox&quot; data-filter-key=&quot;${f.key}&quot; value=&quot;${esc(v)}&quot; ${state.filters[f.key]?.includes(v)?&#x27;checked&#x27;:&#x27;&#x27;}&gt;&lt;span&gt;${esc(v)}&lt;/span&gt;&lt;/label&gt;`).join(&#x27;&#x27;)}&lt;/div&gt;&lt;/details&gt;`).join(&#x27;&#x27;)}&lt;/div&gt;&lt;div class=&quot;pm-filter-foot&quot;&gt;&lt;span&gt;${filtered.length.toLocaleString()} matching plans&lt;/span&gt;&lt;button class=&quot;pm-button pm-button-primary&quot; type=&quot;button&quot; data-done-filters&gt;Show plans&lt;/button&gt;&lt;/div&gt;`;
   }
-  function renderGroupMenu(){$$(&#x27;#pm-group-menu [data-group]&#x27;).forEach(b=&gt;{b.classList.toggle(&#x27;pm-current&#x27;,b.dataset.group===state.group);b.innerHTML=`${b.dataset.group?columns[b.dataset.group]:&#x27;No grouping&#x27;}${b.dataset.group===state.group?icon(&#x27;check&#x27;):&#x27;&#x27;}`;});}
+  function renderGroupMenu(){
+    $(&#x27;#pm-group-menu&#x27;).innerHTML=`&lt;div class=&quot;pm-group-heading&quot;&gt;&lt;span class=&quot;pm-menu-label&quot;&gt;GROUP PLANS BY&lt;/span&gt;&lt;p&gt;Groups nest in the order selected.&lt;/p&gt;&lt;/div&gt;${groupOptions.map(key=&gt;{const order=state.groups.indexOf(key);return `&lt;label class=&quot;pm-group-option ${order&gt;=0?&#x27;pm-current&#x27;:&#x27;&#x27;}&quot;&gt;&lt;input type=&quot;checkbox&quot; data-group=&quot;${key}&quot; ${order&gt;=0?&#x27;checked&#x27;:&#x27;&#x27;}&gt;&lt;span&gt;${columns[key]}&lt;/span&gt;${order&gt;=0?`&lt;span class=&quot;pm-group-order&quot; aria-label=&quot;Grouping level ${order+1}&quot;&gt;${order+1}&lt;/span&gt;`:&#x27;&#x27;}&lt;/label&gt;`;}).join(&#x27;&#x27;)}&lt;div class=&quot;pm-group-footer&quot;&gt;&lt;button class=&quot;pm-text-button&quot; type=&quot;button&quot; data-clear-groups ${state.groups.length?&#x27;&#x27;:&#x27;disabled&#x27;}&gt;Clear grouping&lt;/button&gt;&lt;button class=&quot;pm-button pm-button-quiet&quot; type=&quot;button&quot; data-done-groups&gt;Done&lt;/button&gt;&lt;/div&gt;`;
+  }
   function cell(p,key){
-    if(key===&#x27;name&#x27;)return `&lt;td class=&quot;pm-name-col&quot;&gt;&lt;button type=&quot;button&quot; class=&quot;pm-plan-name&quot; data-expand=&quot;${p.id}&quot; aria-expanded=&quot;${expanded.has(p.id)}&quot;&gt;${esc(p.name)}&lt;/button&gt;&lt;span class=&quot;pm-plan-id&quot;&gt;${p.id}&lt;/span&gt;&lt;/td&gt;`;
+    if(key===&#x27;name&#x27;)return `&lt;td class=&quot;pm-name-col&quot;&gt;&lt;button type=&quot;button&quot; class=&quot;pm-plan-name&quot; data-expand=&quot;${p.id}&quot; aria-expanded=&quot;${expanded.has(p.id)}&quot; aria-controls=&quot;pm-detail-${p.id}&quot;&gt;${esc(p.name)}&lt;/button&gt;&lt;span class=&quot;pm-plan-id&quot;&gt;${p.id}&lt;/span&gt;&lt;/td&gt;`;
     if(key===&#x27;metal&#x27;)return `&lt;td&gt;&lt;span class=&quot;pm-metal pm-metal-${p.metal.toLowerCase()}&quot;&gt;&lt;span class=&quot;pm-metal-dot&quot;&gt;&lt;/span&gt;${p.metal}&lt;/span&gt;&lt;/td&gt;`;
     if(key===&#x27;csr&#x27;)return `&lt;td class=&quot;pm-csr-cell&quot;&gt;${p.csr}&lt;/td&gt;`;
     if(key===&#x27;lock&#x27;)return `&lt;td&gt;&lt;span class=&quot;pm-lock ${p.lock===&#x27;Locked&#x27;?&#x27;pm-is-locked&#x27;:&#x27;&#x27;}&quot;&gt;${icon(p.lock===&#x27;Locked&#x27;?&#x27;lock-keyhole&#x27;:&#x27;lock-keyhole-open&#x27;)}${p.lock}&lt;/span&gt;&lt;/td&gt;`;
     if(key===&#x27;updated&#x27;)return `&lt;td class=&quot;pm-updated&quot;&gt;${dateFormatter.format(p.updated)}&lt;small&gt;${timeFormatter.format(p.updated)}&lt;/small&gt;&lt;/td&gt;`;
     return `&lt;td&gt;${esc(p[key])}&lt;/td&gt;`;
   }
-  function detail(p){const details=[[&#x27;Plan ID&#x27;,p.id],[&#x27;Policy ID&#x27;,p.policy],[&#x27;HIOS ID&#x27;,p.hios],[&#x27;Year&#x27;,p.year],[&#x27;Market&#x27;,p.market],[&#x27;State&#x27;,p.state],[&#x27;Source&#x27;,p.source],[&#x27;Plan Type&#x27;,p.planType],[&#x27;Plan Design Type&#x27;,p.design],[&#x27;Benefit Riders&#x27;,p.riders],[&#x27;AIAN Type&#x27;,p.aian],[&#x27;CSR Level&#x27;,p.csrLevel],[&#x27;Lifestyle Type&#x27;,p.lifestyle]];return `&lt;tr class=&quot;pm-row-detail&quot;&gt;&lt;td colspan=&quot;${state.columns.length+2}&quot;&gt;&lt;div class=&quot;pm-detail-grid&quot;&gt;${details.map(([k,v])=&gt;`&lt;div class=&quot;pm-detail-field&quot;&gt;&lt;span&gt;${k}&lt;/span&gt;&lt;span&gt;${esc(v)}&lt;/span&gt;&lt;/div&gt;`).join(&#x27;&#x27;)}&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;`;}
+  function detail(p){const details=[[&#x27;Plan ID&#x27;,p.id],[&#x27;Policy ID&#x27;,p.policy],[&#x27;HIOS ID&#x27;,p.hios],[&#x27;Year&#x27;,p.year],[&#x27;Market&#x27;,p.market],[&#x27;State&#x27;,p.state],[&#x27;Source&#x27;,p.source],[&#x27;Plan Type&#x27;,p.planType],[&#x27;Plan Design Type&#x27;,p.design],[&#x27;Benefit Riders&#x27;,p.riders],[&#x27;AIAN Type&#x27;,p.aian],[&#x27;CSR Level&#x27;,p.csrLevel],[&#x27;Lifestyle Type&#x27;,p.lifestyle]];return `&lt;tr class=&quot;pm-row-detail&quot; id=&quot;pm-detail-${p.id}&quot;&gt;&lt;td colspan=&quot;${state.columns.length+2}&quot;&gt;&lt;div class=&quot;pm-detail-grid&quot;&gt;${details.map(([k,v])=&gt;`&lt;div class=&quot;pm-detail-field&quot;&gt;&lt;span&gt;${k}&lt;/span&gt;&lt;span&gt;${esc(v)}&lt;/span&gt;&lt;/div&gt;`).join(&#x27;&#x27;)}&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;`;}
   function rebuildEntries(){
     flatEntries=[];
-    if(!state.group){flatEntries=filtered.map(p=&gt;({kind:&#x27;plan&#x27;,plan:p}));return;}
-    const map=new Map();filtered.forEach(p=&gt;{const k=p[state.group];if(!map.has(k))map.set(k,[]);map.get(k).push(p);});
-    [...map.keys()].sort((a,b)=&gt;String(a).localeCompare(String(b),undefined,{numeric:true})).forEach(key=&gt;{const plans=map.get(key);flatEntries.push({kind:&#x27;group&#x27;,key,count:plans.length});if(!collapsed.has(key))plans.forEach(p=&gt;flatEntries.push({kind:&#x27;plan&#x27;,plan:p}));});
+    function visit(plans,depth,path){
+      if(depth===state.groups.length){plans.forEach(p=&gt;flatEntries.push({kind:&#x27;plan&#x27;,plan:p}));return;}
+      const field=state.groups[depth],map=new Map();
+      plans.forEach(p=&gt;{const value=p[field];if(!map.has(value))map.set(value,[]);map.get(value).push(p);});
+      [...map.keys()].sort((a,b)=&gt;String(a).localeCompare(String(b),undefined,{numeric:true})).forEach(value=&gt;{
+        const children=map.get(value),groupPath=[...path,[field,value]],key=JSON.stringify(groupPath);
+        flatEntries.push({kind:&#x27;group&#x27;,key,value,field,depth,count:children.length});
+        if(!collapsed.has(key))visit(children,depth+1,groupPath);
+      });
+    }
+    visit(filtered,0,[]);
   }
   function renderRows(){
     const chunk=flatEntries.slice(0,visibleLimit),span=state.columns.length+2;
     if(!filtered.length){$(&#x27;#pm-tbody&#x27;).innerHTML=`&lt;tr&gt;&lt;td class=&quot;pm-empty&quot; colspan=&quot;${span}&quot;&gt;&lt;h2&gt;No plans match this view&lt;/h2&gt;&lt;p&gt;Try another search or adjust your filters.&lt;/p&gt;&lt;button class=&quot;pm-button&quot; type=&quot;button&quot; data-reset-view&gt;Reset view&lt;/button&gt;&lt;/td&gt;&lt;/tr&gt;`;}
     else $(&#x27;#pm-tbody&#x27;).innerHTML=chunk.map(e=&gt;{
-      if(e.kind===&#x27;group&#x27;)return `&lt;tr class=&quot;pm-group-row&quot;&gt;&lt;td colspan=&quot;${span}&quot;&gt;&lt;button class=&quot;pm-group-toggle&quot; data-toggle-group=&quot;${esc(e.key)}&quot; type=&quot;button&quot; aria-expanded=&quot;${!collapsed.has(e.key)}&quot;&gt;${icon(collapsed.has(e.key)?&#x27;chevron-right&#x27;:&#x27;chevron-down&#x27;)}${esc(e.key)}&lt;span class=&quot;pm-group-total&quot;&gt;${e.count.toLocaleString()} plans&lt;/span&gt;&lt;/button&gt;&lt;/td&gt;&lt;/tr&gt;`;
-      const p=e.plan;return `&lt;tr class=&quot;pm-data-row ${selected.has(p.id)?&#x27;pm-selected&#x27;:&#x27;&#x27;}&quot;&gt;&lt;td&gt;&lt;input type=&quot;checkbox&quot; data-select=&quot;${p.id}&quot; aria-label=&quot;Select ${esc(p.name)} ${p.id}&quot; ${selected.has(p.id)?&#x27;checked&#x27;:&#x27;&#x27;}&gt;&lt;/td&gt;${state.columns.map(k=&gt;cell(p,k)).join(&#x27;&#x27;)}&lt;td&gt;&lt;button class=&quot;pm-icon-button&quot; type=&quot;button&quot; data-expand=&quot;${p.id}&quot; aria-label=&quot;${expanded.has(p.id)?&#x27;Collapse&#x27;:&#x27;Expand&#x27;} ${esc(p.name)}&quot; aria-expanded=&quot;${expanded.has(p.id)}&quot;&gt;${icon(expanded.has(p.id)?&#x27;chevron-up&#x27;:&#x27;chevron-down&#x27;)}&lt;/button&gt;&lt;/td&gt;&lt;/tr&gt;${expanded.has(p.id)?detail(p):&#x27;&#x27;}`;
+      if(e.kind===&#x27;group&#x27;)return `&lt;tr class=&quot;pm-group-row&quot; data-group-depth=&quot;${e.depth}&quot;&gt;&lt;td colspan=&quot;${span}&quot;&gt;&lt;button class=&quot;pm-group-toggle&quot; style=&quot;padding-left:${e.depth*18+4}px&quot; data-toggle-group=&quot;${esc(e.key)}&quot; type=&quot;button&quot; aria-expanded=&quot;${!collapsed.has(e.key)}&quot;&gt;${icon(collapsed.has(e.key)?&#x27;chevron-right&#x27;:&#x27;chevron-down&#x27;)}&lt;span class=&quot;pm-group-field&quot;&gt;${columns[e.field]}:&lt;/span&gt; ${esc(e.value)}&lt;span class=&quot;pm-group-total&quot;&gt;${e.count.toLocaleString()} ${e.count===1?&#x27;plan&#x27;:&#x27;plans&#x27;}&lt;/span&gt;&lt;/button&gt;&lt;/td&gt;&lt;/tr&gt;`;
+      const p=e.plan;return `&lt;tr class=&quot;pm-data-row ${selected.has(p.id)?&#x27;pm-selected&#x27;:&#x27;&#x27;}&quot; data-plan-row=&quot;${p.id}&quot;&gt;&lt;td&gt;&lt;input type=&quot;checkbox&quot; data-select=&quot;${p.id}&quot; aria-label=&quot;Select ${esc(p.name)} ${p.id}&quot; ${selected.has(p.id)?&#x27;checked&#x27;:&#x27;&#x27;}&gt;&lt;/td&gt;${state.columns.map(k=&gt;cell(p,k)).join(&#x27;&#x27;)}&lt;td&gt;&lt;button class=&quot;pm-icon-button&quot; type=&quot;button&quot; data-expand=&quot;${p.id}&quot; aria-label=&quot;${expanded.has(p.id)?&#x27;Collapse&#x27;:&#x27;Expand&#x27;} ${esc(p.name)}&quot; aria-expanded=&quot;${expanded.has(p.id)}&quot; aria-controls=&quot;pm-detail-${p.id}&quot;&gt;${icon(expanded.has(p.id)?&#x27;chevron-up&#x27;:&#x27;chevron-down&#x27;)}&lt;/button&gt;&lt;/td&gt;&lt;/tr&gt;${expanded.has(p.id)?detail(p):&#x27;&#x27;}`;
     }).join(&#x27;&#x27;);
     const loaded=chunk.filter(e=&gt;e.kind===&#x27;plan&#x27;).length;
     const done=visibleLimit&gt;=flatEntries.length;
     $(&#x27;#pm-sentinel&#x27;).colSpan=span;
-    $(&#x27;#pm-scroll-message&#x27;).innerHTML=!filtered.length?&#x27;&#x27;:done?`${icon(&#x27;check&#x27;)} ${state.group&amp;&amp;collapsed.size?&#x27;End of expanded groups&#x27;:&#x27;All matching plans loaded&#x27;}`:`${icon(&#x27;arrow-down&#x27;)} Keep scrolling to load more plans`;
-    $(&#x27;#pm-loaded-status&#x27;).textContent=`${loaded.toLocaleString()} of ${filtered.length.toLocaleString()} plans shown${state.group?&#x27; · grouped by &#x27;+columns[state.group].toLowerCase():&#x27;&#x27;}`;
+    $(&#x27;#pm-scroll-message&#x27;).innerHTML=!filtered.length?&#x27;&#x27;:done?`${icon(&#x27;check&#x27;)} ${state.groups.length&amp;&amp;collapsed.size?&#x27;End of expanded groups&#x27;:&#x27;All matching plans loaded&#x27;}`:`${icon(&#x27;arrow-down&#x27;)} Keep scrolling to load more plans`;
+    $(&#x27;#pm-loaded-status&#x27;).textContent=`${loaded.toLocaleString()} of ${filtered.length.toLocaleString()} plans shown${state.groups.length?&#x27; · grouped by &#x27;+state.groups.map(key=&gt;columns[key].toLowerCase()).join(&#x27; → &#x27;):&#x27;&#x27;}`;
     updateSelection();icons();
   }
   function updateSelection(){
@@ -2182,22 +2194,23 @@ html&gt;body{padding:0}&lt;/style&gt;
     filtered=filterData();rebuildEntries();
     $(&#x27;#pm-results&#x27;).textContent=`${filtered.length.toLocaleString()} ${filtered.length===1?&#x27;plan&#x27;:&#x27;plans&#x27;}`;
     $(&#x27;#pm-search&#x27;).value=state.query;
-    $(&#x27;#pm-group-label&#x27;).textContent=state.group?`Group by: ${columns[state.group]}`:&#x27;Group by&#x27;;
-    const groupKeys=[...new Set(filtered.map(p=&gt;p[state.group]))];
-    const allCollapsed=!!state.group&amp;&amp;groupKeys.length&gt;0&amp;&amp;groupKeys.every(k=&gt;collapsed.has(k));
-    $(&#x27;#pm-collapse&#x27;).disabled=!state.group||!filtered.length;$(&#x27;#pm-collapse&#x27;).innerHTML=`${icon(allCollapsed?&#x27;unfold-vertical&#x27;:&#x27;fold-vertical&#x27;)}&lt;span&gt;${allCollapsed?&#x27;Expand all&#x27;:&#x27;Collapse all&#x27;}&lt;/span&gt;`;
+    $(&#x27;#pm-group-label&#x27;).textContent=state.groups.length?`Group by: ${state.groups.map(key=&gt;columns[key]).join(&#x27; → &#x27;)}`:&#x27;Group by&#x27;;
     const filterCount=Object.keys(state.filters).filter(k=&gt;state.filters[k].length).length;
     $(&#x27;#pm-filter-count&#x27;).textContent=filterCount;$(&#x27;#pm-filter-count&#x27;).hidden=!filterCount;
     $(&#x27;#pm-active-filters&#x27;).innerHTML=Object.entries(state.filters).filter(([,v])=&gt;v.length).map(([k,v])=&gt;`&lt;button type=&quot;button&quot; class=&quot;pm-filter-chip&quot; data-remove-filter=&quot;${k}&quot; aria-label=&quot;Remove ${esc(filterDefs.find(f=&gt;f.key===k).label)} filter&quot;&gt;&lt;span&gt;${esc(filterDefs.find(f=&gt;f.key===k).label)}:&lt;/span&gt; ${esc(v.length&gt;1?v[0]+&#x27; +&#x27;+(v.length-1):v[0])}${icon(&#x27;x&#x27;)}&lt;/button&gt;`).join(&#x27;&#x27;);
     $(&#x27;#pm-thead&#x27;).innerHTML=`&lt;tr&gt;&lt;th&gt;&lt;input type=&quot;checkbox&quot; id=&quot;pm-select-all&quot; aria-label=&quot;Select all matching plans&quot;&gt;&lt;/th&gt;${state.columns.map(key=&gt;`&lt;th ${key===&#x27;name&#x27;?&#x27;class=&quot;pm-name-col&quot;&#x27;:&#x27;&#x27;} aria-sort=&quot;${state.sort.key===key?(state.sort.dir===&#x27;asc&#x27;?&#x27;ascending&#x27;:&#x27;descending&#x27;):&#x27;none&#x27;}&quot;&gt;&lt;button class=&quot;pm-sort-button&quot; type=&quot;button&quot; data-sort=&quot;${key}&quot; aria-label=&quot;Sort by ${columns[key]}${state.sort.key===key?&#x27;, currently &#x27;+(state.sort.dir===&#x27;asc&#x27;?&#x27;ascending&#x27;:&#x27;descending&#x27;):&#x27;&#x27;}&quot;&gt;${columns[key]}${icon(state.sort.key===key?(state.sort.dir===&#x27;asc&#x27;?&#x27;arrow-up&#x27;:&#x27;arrow-down&#x27;):&#x27;arrow-up-down&#x27;)}&lt;/button&gt;&lt;/th&gt;`).join(&#x27;&#x27;)}&lt;th aria-label=&quot;Plan details&quot;&gt;&lt;/th&gt;&lt;/tr&gt;`;
     root.classList.toggle(&#x27;pm-compact&#x27;,state.density===&#x27;Compact&#x27;);
     renderRows();
-    if(openMenu===&#x27;filters&#x27;)renderFilters();if(openMenu===&#x27;fields&#x27;)renderFields();
+    if(openMenu===&#x27;filters&#x27;)renderFilters();if(openMenu===&#x27;fields&#x27;)renderFields();if(openMenu===&#x27;group&#x27;)renderGroupMenu();
     if(resetScroll)$(&#x27;#pm-table-frame&#x27;).scrollTop=0;
     icons();if(openMenu)positionMenu();
   }
   function changeFilter(key,value,checked){const values=new Set(state.filters[key]||[]);if(checked)values.add(value);else values.delete(value);if(values.size)state.filters[key]=[...values];else delete state.filters[key];visibleLimit=30;selected.clear();render(true);persist();}
+  function changeGroup(key,checked){if(!groupOptions.includes(key))return;state.groups=checked?[...new Set([...state.groups,key])]:state.groups.filter(value=&gt;value!==key);collapsed.clear();visibleLimit=30;render(true);persist();}
+  function togglePlan(id){if(expanded.has(id))expanded.delete(id);else expanded.add(id);renderRows();}
   root.addEventListener(&#x27;click&#x27;,event=&gt;{
+    const row=event.target.closest(&#x27;[data-plan-row]&#x27;);
+    if(row&amp;&amp;!event.target.closest(&#x27;input,label,a,select,textarea&#x27;)){const control=event.target.closest(&#x27;button&#x27;);if(!control||control.hasAttribute(&#x27;data-expand&#x27;)){togglePlan(row.dataset.planRow);return;}}
     const b=event.target.closest(&#x27;button&#x27;);if(!b||!root.contains(b))return;
     if(b.dataset.menu){setMenu(b.dataset.menu);return;}
     if(b.id===&#x27;pm-benefits-toggle&#x27;){const open=b.getAttribute(&#x27;aria-expanded&#x27;)===&#x27;true&#x27;;b.setAttribute(&#x27;aria-expanded&#x27;,String(!open));$(&#x27;#pm-benefits-submenu&#x27;).hidden=open;b.innerHTML=`Benefits${icon(open?&#x27;chevron-right&#x27;:&#x27;chevron-down&#x27;)}`;icons();return;}
@@ -2205,10 +2218,10 @@ html&gt;body{padding:0}&lt;/style&gt;
     if(b.id===&#x27;pm-dialog-close&#x27;||b.id===&#x27;pm-dialog-return&#x27;){closeDialog();return;}
     if(b.hasAttribute(&#x27;data-sort&#x27;)){const key=b.dataset.sort;state.sort={key,dir:state.sort.key===key&amp;&amp;state.sort.dir===&#x27;asc&#x27;?&#x27;desc&#x27;:&#x27;asc&#x27;};visibleLimit=30;render(true);persist();return;}
     if(b.hasAttribute(&#x27;data-remove-filter&#x27;)){delete state.filters[b.dataset.removeFilter];visibleLimit=30;selected.clear();render(true);persist();return;}
-    if(b.hasAttribute(&#x27;data-group&#x27;)){state.group=b.dataset.group;collapsed.clear();visibleLimit=30;closeMenu();render(true);persist();return;}
-    if(b.id===&#x27;pm-collapse&#x27;){const keys=[...new Set(filtered.map(p=&gt;p[state.group]))];const all=keys.every(k=&gt;collapsed.has(k));collapsed=all?new Set():new Set(keys);visibleLimit=30;render(true);return;}
+    if(b.hasAttribute(&#x27;data-clear-groups&#x27;)){state.groups=[];collapsed.clear();visibleLimit=30;render(true);persist();return;}
+    if(b.hasAttribute(&#x27;data-done-groups&#x27;)){closeMenu();$$(&#x27;[data-menu]&#x27;).find(button=&gt;button.dataset.menu===&#x27;group&#x27;)?.focus();return;}
     if(b.hasAttribute(&#x27;data-toggle-group&#x27;)){const k=b.dataset.toggleGroup;if(collapsed.has(k))collapsed.delete(k);else collapsed.add(k);rebuildEntries();render();return;}
-    if(b.hasAttribute(&#x27;data-expand&#x27;)){const k=b.dataset.expand;if(expanded.has(k))expanded.delete(k);else expanded.add(k);renderRows();return;}
+    if(b.hasAttribute(&#x27;data-expand&#x27;)){togglePlan(b.dataset.expand);return;}
     if(b.hasAttribute(&#x27;data-reset-columns&#x27;)){state.columns=[...baseColumns];render();persist();return;}
     if(b.hasAttribute(&#x27;data-clear-filters&#x27;)){state.filters={};selected.clear();visibleLimit=30;render(true);persist();return;}
     if(b.hasAttribute(&#x27;data-done-filters&#x27;)){closeMenu();$(&#x27;#pm-filter-trigger&#x27;).focus();return;}
@@ -2219,6 +2232,7 @@ html&gt;body{padding:0}&lt;/style&gt;
   });
   root.addEventListener(&#x27;change&#x27;,event=&gt;{
     const input=event.target;
+    if(input.dataset.group){const key=input.dataset.group;changeGroup(key,input.checked);$(&#x27;#pm-group-menu&#x27;).querySelector(`[data-group=&quot;${key}&quot;]`)?.focus();return;}
     if(input.dataset.column){const k=input.dataset.column;if(input.checked){state.columns.push(k);}else state.columns=state.columns.filter(v=&gt;v!==k);render();persist();return;}
     if(input.dataset.filterKey){changeFilter(input.dataset.filterKey,input.value,input.checked);return;}
     if(input.id===&#x27;pm-select-all&#x27;){if(input.checked)filtered.forEach(p=&gt;selected.add(p.id));else filtered.forEach(p=&gt;selected.delete(p.id));renderRows();return;}
@@ -2234,12 +2248,30 @@ html&gt;body{padding:0}&lt;/style&gt;
     if(event.key===&#x27;Escape&#x27;){if(!$(&#x27;#pm-dialog-backdrop&#x27;).hidden)closeDialog();else if(openMenu){const trigger=$$(&#x27;[data-menu]&#x27;).find(b=&gt;b.dataset.menu===openMenu);closeMenu();trigger?.focus();}}
     if(event.key===&#x27;Tab&#x27;&amp;&amp;!$(&#x27;#pm-dialog-backdrop&#x27;).hidden){const targets=[$(&#x27;#pm-dialog-close&#x27;),$(&#x27;#pm-dialog-return&#x27;)];if(event.shiftKey&amp;&amp;document.activeElement===targets[0]){event.preventDefault();targets[1].focus();}else if(!event.shiftKey&amp;&amp;document.activeElement===targets[1]){event.preventDefault();targets[0].focus();}}
   });
-  window.addEventListener(&#x27;openai:set_globals&#x27;,event=&gt;{const incoming=event.detail?.globals?.widgetState;const saved=incoming?.privateContent?.planManager||incoming?.modelContent?.planManager||incoming?.planManager;if(saved){state=normalize(saved);visibleLimit=30;collapsed.clear();selected.clear();render(true);}});
+  window.addEventListener(&#x27;openai:set_globals&#x27;,event=&gt;{const incoming=event.detail?.globals?.widgetState;const saved=incoming?.privateContent?.planManager||incoming?.modelContent?.planManager||incoming?.planManager;if(saved){const next=normalize(saved);if(JSON.stringify(next)===JSON.stringify(state))return;state=next;visibleLimit=30;collapsed.clear();selected.clear();render(true);}});
   render();
   if(globalThis.Tweak){const appearance={density:state.density};const tweak=new Tweak({container:root,onChange:()=&gt;{state.density=appearance.density;root.classList.toggle(&#x27;pm-compact&#x27;,state.density===&#x27;Compact&#x27;);persist();}});tweak.addSelect(appearance,&#x27;density&#x27;,{label:&#x27;Row density&#x27;,options:[&#x27;Comfortable&#x27;,&#x27;Compact&#x27;],reference:&#x27;planManager.density&#x27;});}
 })();
 &lt;/script&gt;
 &lt;style&gt;#oscar-plan-mock.pm-compact .pm-table td{padding-block:10px;height:54px}#oscar-plan-mock.pm-compact .pm-group-row td{height:36px}#oscar-plan-mock.pm-compact .pm-row-detail td{padding-block:16px}&lt;/style&gt;
+
+&lt;style&gt;
+#oscar-plan-mock .pm-data-row{cursor:var(--cursor-interaction,pointer)}
+#oscar-plan-mock .pm-group-menu{width:260px;padding:7px}
+#oscar-plan-mock .pm-group-heading p{font-size:11px;color:var(--pm-muted);padding:0 9px 9px}
+#oscar-plan-mock .pm-group-option{display:flex;align-items:center;gap:9px;min-height:40px;padding:9px 10px;border-radius:4px;font-size:12px;cursor:var(--cursor-interaction,pointer)}
+#oscar-plan-mock .pm-group-option:hover{background:var(--pm-soft)}
+#oscar-plan-mock .pm-group-order{margin-left:auto;display:inline-flex;justify-content:center;align-items:center;min-width:18px;height:18px;font-size:10px;border-radius:4px;background:var(--pm-bg);color:var(--pm-purple-ink)}
+#oscar-plan-mock .pm-group-footer{border-top:1px solid var(--pm-border);display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:7px;padding:10px 5px 3px}
+#oscar-plan-mock .pm-group-field{font-weight:400;color:var(--pm-muted)}
+#oscar-plan-mock .pm-group-row td{white-space:normal}
+#oscar-plan-mock .pm-group-toggle{flex-wrap:wrap;min-height:28px}
+#oscar-plan-mock .pm-group-controls{min-width:0;max-width:100%}
+#oscar-plan-mock .pm-group-controls&gt;.pm-control-wrap{min-width:0;max-width:100%}
+#oscar-plan-mock .pm-group-controls [data-menu=group]{white-space:normal;text-align:left;justify-content:flex-start;max-width:100%}
+#oscar-plan-mock .pm-table-bottom&gt;span{min-width:0}
+@media(pointer:coarse){#oscar-plan-mock .pm-group-option{min-height:44px}}
+&lt;/style&gt;
 
 &lt;script&gt;
 (() =&gt; {

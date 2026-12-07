@@ -4,7 +4,9 @@ An interactive, static prototype of the updated Plan Management view, built with
 
 - Three navigation menus, including the nested Benefits menu
 - Custom columns, hidden filters, and a live matching-plan count
-- Sortable columns, grouping by State, Year, or Metal, and infinite scrolling
+- Sortable columns and infinite scrolling
+- Multi-select grouping by State, Year, Metal, and Plan Name, nested in selection order
+- Click anywhere on a plan row to expand its details; selection checkboxes remain independent
 - Browser-local saved view settings; the initial year is the current year plus one
 
 This is a design preview. Navigation destinations are previews and all plan records are generated sample data. No production systems, credentials, or real plan records are connected.
