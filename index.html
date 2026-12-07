@@ -1966,6 +1966,7 @@ html&gt;body{padding:0}&lt;/style&gt;
     if (href == null) {
       return;
     }
+    if (link?.getAttribute(&quot;target&quot;) === &quot;_top&quot; &amp;&amp; href.startsWith(&quot;./&quot;)) return;
     if (href.startsWith(&quot;#&quot;)) {
       let id;
       try {
