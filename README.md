@@ -5,6 +5,7 @@
 An interactive, static prototype of the Plans view, built with synthetic plan data.
 
 - Products page with Name, Metal, States, and Plans, plus all 65 Plan Loader fields visible by default and individually toggleable
+- Product Suite identifies each row's source tab (Core Bronze, Core Silver, Signature (Clinical), and the other product tabs); it is visible by default, sortable, toggleable, filterable, and available for grouping
 - Three navigation menus, including the nested Benefits menu
 - Custom columns, hidden filters, and a live matching-plan count
 - Sortable columns and infinite scrolling
@@ -30,7 +31,7 @@ Open `index.html` in a modern browser. The page uses the bundled standalone view
 
 ## Product reference
 
-Products and Plan Loader values come from [PY28 Strawman - v.11.30.26](https://docs.google.com/spreadsheets/d/1wHrZi9J3QDfmSu_4mrhs4HU-GLhWnP1xuVserQBykb8/edit?gid=0#gid=0). Each distinct set of Plan Loader values appears in a separate row, including CSR and state-specific differences. The imported catalog currently has 79 products and 156 rows. Identical configurations within a product stay together even when columns are hidden. Each row shows only its states and matching reference-sheet plan variants; clicking its plan count opens those variants. Blank states remain unspecified. The Plans and Policies pages continue to use generated sample records.
+Products and Plan Loader values come from [PY28 Strawman - v.11.30.26](https://docs.google.com/spreadsheets/d/1wHrZi9J3QDfmSu_4mrhs4HU-GLhWnP1xuVserQBykb8/edit?gid=0#gid=0). Each distinct set of Plan Loader values appears in a separate row, including CSR and state-specific differences. The imported catalog currently has 79 products and 156 rows. Identical configurations within the same product and suite stay together even when columns are hidden. Each row shows only its states and matching reference-sheet plan variants; clicking its plan count opens those variants. Blank states remain unspecified. The Plans and Policies pages continue to use generated sample records.
 
 Product editing statuses are illustrative prototype values; the reference workbook does not define them.
 
