@@ -30,7 +30,7 @@ Open `index.html` in a modern browser. The page uses the bundled standalone view
 
 ## Product reference
 
-Products and Plan Loader values come from [PY28 Strawman - v.11.30.26](https://docs.google.com/spreadsheets/d/1wHrZi9J3QDfmSu_4mrhs4HU-GLhWnP1xuVserQBykb8/edit?gid=0#gid=0). Repeated and CSR variants roll up under their base product. Plans counts on Products represent reference-sheet variants, not a count of production plan records. Blank states remain unspecified and differing field values are labeled Varies. The Plans and Policies pages continue to use generated sample records.
+Products and Plan Loader values come from [PY28 Strawman - v.11.30.26](https://docs.google.com/spreadsheets/d/1wHrZi9J3QDfmSu_4mrhs4HU-GLhWnP1xuVserQBykb8/edit?gid=0#gid=0). Each distinct set of Plan Loader values appears in a separate row, including CSR and state-specific differences. The imported catalog currently has 79 products and 156 rows. Identical configurations within a product stay together even when columns are hidden. Each row shows only its states and matching reference-sheet plan variants; clicking its plan count opens those variants. Blank states remain unspecified. The Plans and Policies pages continue to use generated sample records.
 
 Product lock statuses are illustrative prototype values; the reference workbook does not define them.
 
