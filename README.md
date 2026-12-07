@@ -1,9 +1,10 @@
 # Plans mock
 
-[Open the shared mock](https://allielake1.github.io/plan-management-mock/).
+[Products](https://allielake1.github.io/plan-management-mock/products.html) · [Plans](https://allielake1.github.io/plan-management-mock/).
 
 An interactive, static prototype of the Plans view, built with synthetic plan data.
 
+- Products page with Name, Metal, States, and Plans, plus all 65 toggleable Plan Loader fields from the reference workbook
 - Three navigation menus, including the nested Benefits menu
 - Custom columns, hidden filters, and a live matching-plan count
 - Sortable columns and infinite scrolling
@@ -23,3 +24,7 @@ Each viewer’s column choices, filters, search, sorting, and grouping are remem
 ## Local use
 
 Open `index.html` in a modern browser. The page uses the bundled standalone viewer and a version-pinned Lucide icon library from a CDN; no build step is required.
+
+## Product reference
+
+Products and Plan Loader values come from [PY28 Strawman - v.11.30.26](https://docs.google.com/spreadsheets/d/1wHrZi9J3QDfmSu_4mrhs4HU-GLhWnP1xuVserQBykb8/edit?gid=0#gid=0). Repeated and CSR variants roll up under their base product. Plans counts on Products represent reference-sheet variants, not a count of production plan records. Blank states remain unspecified and differing field values are labeled Varies. The Plans and Policies pages continue to use generated sample records.

@@ -1995,11 +1995,12 @@ html&gt;body{padding:0}&lt;/style&gt;
 })();
 &lt;/script&gt;
 &lt;div id=&quot;oscar-plan-mock&quot; aria-label=&quot;Policies interface preview&quot; data-release=&quot;plans-policies-v4&quot; data-plan-id=&quot;__POLICY_PLAN_ID__&quot;&gt;
-  &lt;header class=&quot;pm-nav&quot;&gt;
+  &lt;header class=&quot;pm-nav&quot; data-navigation-version=&quot;products-v5&quot;&gt;
     &lt;div class=&quot;pm-nav-wrap&quot;&gt;
       &lt;button type=&quot;button&quot; class=&quot;pm-brand pm-nav-button&quot; data-menu=&quot;configuration&quot; aria-expanded=&quot;false&quot; aria-controls=&quot;pm-configuration-menu&quot;&gt;&lt;span class=&quot;pm-oscar&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;span class=&quot;pm-brand-divider&quot;&gt;&lt;/span&gt;&lt;span&gt;Plans &amp;amp; Benefits Configuration&lt;/span&gt;&lt;i data-lucide=&quot;chevron-down&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/button&gt;
       &lt;div class=&quot;pm-menu pm-nav-menu&quot; id=&quot;pm-configuration-menu&quot; hidden&gt;
         &lt;span class=&quot;pm-menu-label&quot;&gt;CONFIGURATION&lt;/span&gt;
+        &lt;a class=&quot;pm-menu-item&quot; href=&quot;./products.html&quot; target=&quot;_top&quot;&gt;Products&lt;/a&gt;
         &lt;a class=&quot;pm-menu-item&quot; href=&quot;./&quot; target=&quot;_top&quot;&gt;Plans&lt;/a&gt;
         &lt;button class=&quot;pm-menu-item pm-current&quot; type=&quot;button&quot; data-nav=&quot;Policies&quot;&gt;Policies&lt;/button&gt;
         &lt;button class=&quot;pm-menu-item&quot; type=&quot;button&quot; id=&quot;pm-benefits-toggle&quot; aria-expanded=&quot;false&quot; aria-controls=&quot;pm-benefits-submenu&quot;&gt;Benefits&lt;i data-lucide=&quot;chevron-right&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/button&gt;
@@ -2065,6 +2066,7 @@ html&gt;body{padding:0}&lt;/style&gt;
 #oscar-plan-mock .pm-policy-count svg{width:12px;height:12px;opacity:.65}
 @media(pointer:coarse){#oscar-plan-mock .pm-policy-count{min-height:44px;min-width:44px}}
 &lt;/style&gt;
+&lt;style&gt;#oscar-plan-mock .pm-menu-item[href]{text-decoration:none}&lt;/style&gt;
 &lt;style&gt;
 #oscar-plan-mock .pm-policy-main{min-height:640px}
 #oscar-plan-mock .pm-policy-breadcrumb{display:flex;align-items:center;gap:10px;flex-wrap:wrap;color:var(--pm-muted);font-size:11px;margin-bottom:23px}
