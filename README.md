@@ -1,6 +1,6 @@
 # Plans, Products, and Policies mock
 
-[Plans](https://allielake1.github.io/plan-management-mock/) · [Products](https://allielake1.github.io/plan-management-mock/products.html)
+[Plans](https://allielake1.github.io/plan-management-mock/) · [Products](https://allielake1.github.io/plan-management-mock/products.html) · [Benefits](https://allielake1.github.io/plan-management-mock/benefits.html)
 
 The hierarchy is **Plans → Products → Policies**. The spreadsheet design catalog appears on Plans; the former generated plan records appear on Products. Navigation follows the same order.
 
@@ -22,4 +22,12 @@ The changes section on Plans compares reference data with the initial import. Lo
 
 ## GitHub Pages
 
-Publish the main branch from the repository root. The site consists of three static pages and requires no server or build step to use. The pages use a bundled viewer and a version-pinned Lucide icon library from a CDN.
+Publish the main branch from the repository root. The site consists of four static pages and requires no server or build step to use. The pages use a bundled viewer and a version-pinned Lucide icon library from a CDN.
+
+## Unified Benefits workspace
+
+Benefits combines primary and granular definitions, scoped exceptions, and EHB configuration. EHB is a section of each benefit, rather than a separate configuration destination; granular benefits inherit their primary benefit's EHB rules. Editing a shared rule makes that ownership explicit.
+
+The workspace includes sample definitions, shared exceptions with product criteria and optional individual product selection, English/Spanish copies per client, comments, and state/year EHB rules with CMS benefit, Required By, Is EHB, and Is Covered. Editors validate duplicate EHB mappings, benefit types, required copy, and selected product scope. Definitions, exceptions, EHB changes, status toggles, and view preferences save in the viewer's browser.
+
+The layout follows the supplied production Benefits and Benefit Exception Manager workflows. All benefit rule content and associations in this public mock are illustrative fixtures. The mock does not change either production tool.
