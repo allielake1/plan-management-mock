@@ -9,6 +9,7 @@ The hierarchy is **Plans → Products → Policies**. The spreadsheet design cat
 - Products displays every former expanded attribute as a sortable, toggleable column. Rows do not expand.
 - Each product's Policies count opens its policies. Breadcrumbs link to the product and its parent plan.
 - Editing status is a keyboard-accessible Editing / Locked switch on each row. Status changes and presentation settings save in the viewer's browser.
+- Plans, Products, and Policies share table headers, row spacing, typography, dividers, hover states, sort controls, and status switches.
 - Custom columns, filtering, applied filter badges, multi-select nested grouping, sortable columns, and infinite scroll remain available.
 - The default Products year is the current year plus one. Entering from a plan shows all its assigned products; users can then filter that list.
 

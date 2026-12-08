@@ -1994,7 +1994,7 @@ html&gt;body{padding:0}&lt;/style&gt;
   syncTheme();
 })();
 &lt;/script&gt;
-&lt;div id=&quot;oscar-plan-mock&quot; aria-label=&quot;Products interface preview&quot; data-plan-id=&quot;__REFERENCE_PLAN_ID__&quot; data-product-id=&quot;__PRODUCT_ID__&quot; data-release=&quot;hierarchy-v15-products&quot;&gt;
+&lt;div id=&quot;oscar-plan-mock&quot; aria-label=&quot;Products interface preview&quot; data-plan-id=&quot;__REFERENCE_PLAN_ID__&quot; data-product-id=&quot;__PRODUCT_ID__&quot; data-release=&quot;hierarchy-v17-products&quot;&gt;
   &lt;header class=&quot;pm-nav&quot; data-navigation-version=&quot;products-v5&quot;&gt;
     &lt;div class=&quot;pm-nav-wrap&quot;&gt;
       &lt;button type=&quot;button&quot; class=&quot;pm-brand pm-nav-button&quot; data-menu=&quot;configuration&quot; aria-expanded=&quot;false&quot; aria-controls=&quot;pm-configuration-menu&quot;&gt;&lt;span class=&quot;pm-oscar&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;span class=&quot;pm-brand-divider&quot;&gt;&lt;/span&gt;&lt;span&gt;Plans &amp;amp; Benefits Configuration&lt;/span&gt;&lt;i data-lucide=&quot;chevron-down&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/button&gt;
@@ -2030,7 +2030,7 @@ html&gt;body{padding:0}&lt;/style&gt;
     &lt;/div&gt;
     &lt;div class=&quot;pm-view-row&quot;&gt;&lt;div class=&quot;pm-group-controls&quot;&gt;&lt;div class=&quot;pm-control-wrap&quot;&gt;&lt;button class=&quot;pm-button pm-button-quiet&quot; type=&quot;button&quot; data-menu=&quot;group&quot; aria-expanded=&quot;false&quot; aria-controls=&quot;pm-group-menu&quot;&gt;&lt;i data-lucide=&quot;layers&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;span id=&quot;pm-group-label&quot;&gt;Group by&lt;/span&gt;&lt;i data-lucide=&quot;chevron-down&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/button&gt;&lt;div class=&quot;pm-menu pm-group-menu&quot; id=&quot;pm-group-menu&quot; aria-label=&quot;Group products&quot; hidden&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;pm-active-filters&quot; id=&quot;pm-active-filters&quot; aria-label=&quot;Active filters&quot;&gt;&lt;/div&gt;&lt;/div&gt;
     &lt;div class=&quot;pm-selection&quot; id=&quot;pm-selection&quot; hidden&gt;&lt;span id=&quot;pm-selection-count&quot;&gt;&lt;/span&gt;&lt;button class=&quot;pm-text-button&quot; id=&quot;pm-clear-selection&quot; type=&quot;button&quot;&gt;Clear selection&lt;/button&gt;&lt;span&gt;Use Actions to update selected products&lt;/span&gt;&lt;/div&gt;
-    &lt;div class=&quot;pm-table-frame&quot; id=&quot;pm-table-frame&quot; aria-label=&quot;Products, scroll to load more&quot;&gt;&lt;table class=&quot;pm-table&quot; id=&quot;pm-table&quot;&gt;&lt;thead id=&quot;pm-thead&quot;&gt;&lt;/thead&gt;&lt;tbody id=&quot;pm-tbody&quot;&gt;&lt;/tbody&gt;&lt;tfoot&gt;&lt;tr&gt;&lt;td id=&quot;pm-sentinel&quot; colspan=&quot;7&quot;&gt;&lt;span class=&quot;pm-scroll-message&quot; id=&quot;pm-scroll-message&quot;&gt;&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tfoot&gt;&lt;/table&gt;&lt;/div&gt;
+    &lt;div class=&quot;pm-table-frame&quot; id=&quot;pm-table-frame&quot; aria-label=&quot;Products, scroll to load more&quot;&gt;&lt;table class=&quot;pm-table pm-entity-table&quot; id=&quot;pm-table&quot;&gt;&lt;thead id=&quot;pm-thead&quot;&gt;&lt;/thead&gt;&lt;tbody id=&quot;pm-tbody&quot;&gt;&lt;/tbody&gt;&lt;tfoot&gt;&lt;tr&gt;&lt;td id=&quot;pm-sentinel&quot; colspan=&quot;7&quot;&gt;&lt;span class=&quot;pm-scroll-message&quot; id=&quot;pm-scroll-message&quot;&gt;&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tfoot&gt;&lt;/table&gt;&lt;/div&gt;
     &lt;div class=&quot;pm-table-bottom&quot;&gt;&lt;span id=&quot;pm-loaded-status&quot;&gt;&lt;/span&gt;&lt;span&gt;&lt;i data-lucide=&quot;circle-check&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;Preferences saved automatically&lt;/span&gt;&lt;/div&gt;
   &lt;/main&gt;
   &lt;div class=&quot;pm-toast&quot; id=&quot;pm-toast&quot; role=&quot;status&quot; hidden&gt;&lt;/div&gt;
@@ -2298,7 +2298,7 @@ function saveProductStatus(id,status){const statuses=readProductStatusOverrides(
 &lt;style&gt;#oscar-plan-mock.pm-compact .pm-table td{padding-block:10px;height:54px}#oscar-plan-mock.pm-compact .pm-group-row td{height:36px}#oscar-plan-mock.pm-compact .pm-row-detail td{padding-block:16px}&lt;/style&gt;
 
 &lt;style&gt;
-#oscar-plan-mock .pm-data-row{cursor:var(--cursor-interaction,pointer)}
+
 #oscar-plan-mock .pm-group-menu{width:260px;padding:7px}
 #oscar-plan-mock .pm-group-heading p{font-size:11px;color:var(--pm-muted);padding:0 9px 9px}
 #oscar-plan-mock .pm-group-option{display:flex;align-items:center;gap:9px;min-height:40px;padding:9px 10px;border-radius:4px;font-size:12px;cursor:var(--cursor-interaction,pointer)}
@@ -2364,6 +2364,38 @@ function saveProductStatus(id,status){const statuses=readProductStatusOverrides(
 @media(max-width:560px){#oscar-plan-mock .pm-parent-context{align-items:flex-start;flex-direction:column;gap:10px}#oscar-plan-mock .pd-table th.pd-name-column{left:auto}}
 @media(pointer:coarse){#oscar-plan-mock .pm-editing-switch{min-width:100px;min-height:44px}}
 @media(prefers-reduced-motion:reduce){#oscar-plan-mock .pm-switch-thumb{transition:none}}
+
+&lt;/style&gt;
+&lt;style&gt;
+/* Shared table presentation for Plans, Products, and Policies. */
+#oscar-plan-mock .pm-table.pm-entity-table{font-size:12px;line-height:1.5;color:var(--pm-text);border-collapse:separate;border-spacing:0;width:100%;text-align:left}
+#oscar-plan-mock .pm-table.pm-entity-table&gt;thead&gt;tr&gt;th{height:48px;padding:0 12px;width:auto;border:0;border-bottom:1px solid var(--pm-border);background:var(--pm-soft);color:var(--pm-muted);font-size:11px;font-weight:500;vertical-align:middle;white-space:normal}
+#oscar-plan-mock .pm-table.pm-entity-table&gt;tbody&gt;tr&gt;td{height:68px;padding:14px 12px;width:auto;border:0;border-bottom:1px solid var(--pm-border);background:var(--pm-bg);font-size:12px;font-weight:400;line-height:1.5;vertical-align:middle}
+#oscar-plan-mock .pm-entity-table .pm-sort-button{min-height:48px;font-size:11px;font-weight:500;line-height:1.5;white-space:normal;text-align:left;gap:6px}
+#oscar-plan-mock .pm-entity-table .pm-sort-button svg{width:12px;height:12px;flex-shrink:0}
+#oscar-plan-mock .pm-table.pm-entity-table&gt;tbody&gt;tr:where([data-product-row],[data-policy-id]):hover&gt;td{background:var(--pm-soft)}
+#oscar-plan-mock .pm-table.pm-entity-table&gt;tbody&gt;tr.pm-selected&gt;td{background:var(--pm-purple-soft)}
+#oscar-plan-mock .pm-entity-table :is(.pd-product-name,.pm-plan-name){font-size:12px;font-weight:500;line-height:1.5;color:var(--pm-text)}
+#oscar-plan-mock .pm-entity-table :is(.pd-product-id,.pm-updated small,.pm-parent-link small){font-size:10px;line-height:1.5;color:var(--pm-muted);margin-top:4px}
+#oscar-plan-mock .pm-entity-table :is(.pm-editing-switch,.pm-parent-link,.pm-updated){font-size:12px;line-height:1.5}
+#oscar-plan-mock .pm-entity-table .pm-policy-count{font-size:12px;font-weight:500;line-height:1.5}
+#oscar-plan-mock .pm-entity-table :is(.pd-status-column,.pd-status-cell,.pm-record-status){width:132px;min-width:132px;max-width:132px;position:sticky;left:0;border-right:0}
+#oscar-plan-mock .pm-entity-table :is(.pd-name-column,.pd-name-cell,.pm-name-col){width:280px;min-width:280px;max-width:320px;position:sticky;left:132px;border-right:1px solid var(--pm-border);white-space:normal}
+#oscar-plan-mock .pm-entity-table td:is(.pd-status-cell,.pd-name-cell,.pm-record-status,.pm-name-col){z-index:2}
+#oscar-plan-mock .pm-entity-table th:is(.pd-status-column,.pd-name-column,.pm-record-status,.pm-name-col){z-index:6}
+#oscar-plan-mock #pm-table.pm-entity-table{--pm-name-offset:34px}
+#oscar-plan-mock #pm-table.pm-entity-table:has(.pm-record-status){--pm-name-offset:166px}
+#oscar-plan-mock #pm-table.pm-entity-table .pm-record-status{left:34px}
+#oscar-plan-mock #pm-table.pm-entity-table .pm-name-col{left:var(--pm-name-offset);width:280px;min-width:280px;max-width:320px}
+#oscar-plan-mock #pm-table.pm-entity-table&gt;thead&gt;tr&gt;th:first-child,#oscar-plan-mock #pm-table.pm-entity-table&gt;tbody&gt;tr[data-product-row]&gt;td:first-child{position:sticky;left:0;width:34px;min-width:34px;max-width:34px;padding-inline:9px;z-index:2}
+#oscar-plan-mock #pm-table.pm-entity-table&gt;thead&gt;tr&gt;th:first-child{z-index:6}
+#oscar-plan-mock .pm-table.pm-entity-table&gt;tbody&gt;tr:is(.pm-group-row,.pd-group-row)&gt;td{height:42px;padding:7px 12px;position:static;min-width:0;max-width:none;background:var(--pm-soft);white-space:normal}
+#oscar-plan-mock .pm-entity-table :is(.pm-group-toggle,.pd-group-button){min-height:28px;font-size:11px;font-weight:500;line-height:1.5;width:100%}
+#oscar-plan-mock .pm-entity-table&gt;tfoot&gt;tr&gt;td{height:50px;padding:14px 12px;text-align:center;font-size:11px;color:var(--pm-muted);border:0}
+#oscar-plan-mock .pm-policy-table&gt;tbody&gt;tr&gt;td:first-child{font-weight:500;font-variant-numeric:tabular-nums}
+#oscar-plan-mock.pm-compact .pm-table.pm-entity-table&gt;tbody&gt;tr&gt;td{height:54px;padding-block:10px}
+#oscar-plan-mock.pm-compact .pm-table.pm-entity-table&gt;tbody&gt;tr:is(.pm-group-row,.pd-group-row)&gt;td{height:36px;padding-block:4px}
+@media(max-width:560px){#oscar-plan-mock .pm-entity-table :is(.pd-name-column,.pd-name-cell,.pm-name-col){position:static}}
 
 &lt;/style&gt;
 &lt;script&gt;
