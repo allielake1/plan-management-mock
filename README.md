@@ -27,7 +27,7 @@ Publish the main branch from the repository root. The site consists of four stat
 
 ## Unified Benefits workspace
 
-Benefits combines primary and granular definitions, scoped exceptions, and EHB configuration. EHB is a section of each benefit, rather than a separate configuration destination; granular benefits inherit their primary benefit's EHB rules. Editing a shared rule makes that ownership explicit.
+Benefits opens with primary benefit definitions. Each primary row expands to show its granular child benefits, and each granular detail links back to its primary benefit. Search and filters retain the primary parent around matching children. New granular definitions are created from their primary benefit. The workspace combines definitions, scoped exceptions, and EHB configuration. EHB is a section of each benefit, rather than a separate configuration destination; granular benefits inherit their primary benefit's EHB rules. Editing a shared rule makes that ownership explicit.
 
 The workspace includes sample definitions, shared exceptions with product criteria and optional individual product selection, English/Spanish copies per client, comments, and state/year EHB rules with CMS benefit, Required By, Is EHB, and Is Covered. Editors validate duplicate EHB mappings, benefit types, required copy, and selected product scope. Definitions, exceptions, EHB changes, status toggles, and view preferences save in the viewer's browser.
 
