@@ -2224,6 +2224,7 @@ function saveProductStatus(id,status){const statuses=readProductStatusOverrides(
     {key:&#x27;lifestyle&#x27;,label:&#x27;Lifestyle Type&#x27;,values:[&#x27;None&#x27;,&#x27;CHOICE&#x27;,&#x27;Buena Salud&#x27;]},
     {key:&#x27;updated&#x27;,label:&#x27;Last Updated&#x27;,values:[&#x27;Last 7 days&#x27;,&#x27;Last 30 days&#x27;,&#x27;Last 90 days&#x27;]}
   ];
+  filterDefs.filter(field=&gt;![&#x27;lock&#x27;,&#x27;updated&#x27;].includes(field.key)).forEach(field=&gt;{field.values=[...new Set([...field.values,...Object.values(entityEdits.products||{}).map(patch=&gt;patch[field.key]).filter(value=&gt;typeof value===&#x27;string&#x27;)])];});
   const groupOptions = [&#x27;state&#x27;,&#x27;year&#x27;,&#x27;metal&#x27;,&#x27;name&#x27;];
   const defaults = () =&gt; ({version:7,contextId,statusOverrides:{},filters:{year:[String(defaultYear)]},columns:[...baseColumns],sort:{key:&#x27;updated&#x27;,dir:&#x27;desc&#x27;},groups:[],query:&#x27;&#x27;,density:&#x27;Comfortable&#x27;});
   const normalize = saved =&gt; {
