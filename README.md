@@ -18,7 +18,7 @@ Reference plan designs and Plan Loader values come from [PY28 Strawman - v.11.30
 
 Products and policies are generated sample records. Parent assignments are illustrative: a product is matched by metal and state, with name and CSR used when available. Sample products with no compatible reference plan remain Unassigned. The spreadsheet does not define these assignments or editing statuses. No production systems or credentials are connected.
 
-The changes section on Plans compares reference data and editing status with the initial import. Changing navigation labels, columns, grouping, or filters does not create a data change. Each viewer's status and view choices stay in that browser and do not sync between users or devices.
+The changes section on Plans compares reference data with the initial import. Locking, unlocking, navigation labels, columns, grouping, and filters are excluded. Spreadsheet column references are omitted from displayed details. Each viewer's status and view choices stay in that browser and do not sync between users or devices.
 
 ## GitHub Pages
 
