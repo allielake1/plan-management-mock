@@ -8,6 +8,9 @@ The hierarchy is **Plans → Products → Policies**. The spreadsheet design cat
 - Each plan's Products count opens exactly its assigned products across all sample years. Products links back to the selected reference plan, with a Plan column in the full product listing.
 - Products displays every former expanded attribute as a sortable, toggleable column. Rows do not expand.
 - Each product's Policies count opens its policies. Breadcrumbs link to the product and its parent plan.
+- Click any editable data cell to change it while its row is Editing. Enter, Save, or leaving the cell saves valid changes; Escape and Cancel discard the edit. Locked rows are read-only until unlocked. Required values, state codes, years, and HIOS IDs are validated.
+- Record identifiers, parent links, relationship counts, calculated CSR/AIAN, and Last updated remain read-only. Business edits are stored in one browser-local data store across Plans, Products, and Policies. Editing a record preserves its identity and existing child assignments. These edits are individual mock data and do not sync to teammates or production.
+- Plan data edits appear in the changes section against the retained initial import.
 - Editing status is a keyboard-accessible Editing / Locked switch on each row. Status changes and presentation settings save in the viewer's browser.
 - Plans, Products, and Policies share table headers, row spacing, typography, dividers, hover states, sort controls, and status switches.
 - Custom columns, filtering, applied filter badges, multi-select nested grouping, sortable columns, and infinite scroll remain available.
